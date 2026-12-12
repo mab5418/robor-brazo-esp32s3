@@ -765,7 +765,7 @@ def _pagina_conjunto_planta(c: pdfcanvas.Canvas, total: int) -> None:
     planos.parrafo(
         c, 250.0, 375.0, 120,
         "La pose TRANSPORTE es solo una configuracion de dibujo. El guardado "
-        "aprobado es el chasis sin brazo (244 x 206 x 132 mm) y el brazo como "
+        "aprobado es el chasis sin brazo (244 x 214 x 132 mm) y el brazo como "
         "modulo separado; el conjunto montado no cabe en el cubo de 250 mm.",
         fuente=2.3, interlineado=3.8,
     )

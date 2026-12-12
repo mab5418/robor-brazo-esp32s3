@@ -1,6 +1,6 @@
 # Exportación CAD — Etapa 3
 
-Fecha: 2026-12-12T11:17:06
+Fecha: 2026-12-12T16:10:13
 
 ## Resumen
 
@@ -18,9 +18,9 @@ Fecha: 2026-12-12T11:17:06
 | Proceso | Pieza | Formato | Archivo | Bytes | Dimensiones (mm) |
 |---|---|---|---|---:|---|
 | impresion | Soporte de motor izquierdo | STL | `cad\export\piezas_3d\soporte_motor_izquierdo.stl` | 14084 | 74.0 x 50.0 x 23.0 |
-| impresion | Soporte de motor izquierdo | STEP | `cad\export\piezas_3d\soporte_motor_izquierdo.step` | 33683 | 74.0 x 50.0 x 23.0 |
+| impresion | Soporte de motor izquierdo | STEP | `cad\export\piezas_3d\soporte_motor_izquierdo.step` | 33703 | 74.0 x 50.0 x 23.0 |
 | impresion | Soporte de motor derecho | STL | `cad\export\piezas_3d\soporte_motor_derecho.stl` | 20384 | 74.0 x 50.0 x 23.0 |
-| impresion | Soporte de motor derecho | STEP | `cad\export\piezas_3d\soporte_motor_derecho.step` | 36126 | 74.0 x 50.0 x 23.0 |
+| impresion | Soporte de motor derecho | STEP | `cad\export\piezas_3d\soporte_motor_derecho.step` | 36142 | 74.0 x 50.0 x 23.0 |
 | impresion | Torreta del hombro | STL | `cad\export\piezas_3d\torre_hombro.stl` | 37684 | 56.0 x 56.0 x 27.1 |
 | impresion | Torreta del hombro | STEP | `cad\export\piezas_3d\torre_hombro.step` | 13632 | 56.0 x 56.0 x 27.1 |
 | impresion | Horquilla y collar del hombro | STL | `cad\export\piezas_3d\yugo_hombro.stl` | 74184 | 44.1 x 58.1 x 44.1 |
@@ -48,21 +48,21 @@ Fecha: 2026-12-12T11:17:06
 | carton | Pared delantera | DXF | `cad\export\carton_3mm\pared_delantera.dxf` | 43995 | 148.0 x 51.0 x 3.0 |
 | carton | Pared trasera | DXF | `cad\export\carton_3mm\pared_trasera.dxf` | 43991 | 148.0 x 51.0 x 3.0 |
 | carton | Bandeja de electrónica (solo placa) | DXF | `cad\export\carton_3mm\bandeja_placa.dxf` | 47204 | 200.0 x 120.0 x 3.0 |
-| conjunto | robot_completo.step | STEP | `cad\export\conjunto\robot_completo.step` | 2121718 | - |
+| conjunto | robot_completo.step | STEP | `cad\export\conjunto\robot_completo.step` | 2121796 | - |
 | conjunto | robot_completo.stl | STL | `cad\export\conjunto\robot_completo.stl` | 540884 | - |
-| conjunto | chasis_carton.step | STEP | `cad\export\conjunto\chasis_carton.step` | 1691137 | - |
+| conjunto | chasis_carton.step | STEP | `cad\export\conjunto\chasis_carton.step` | 1691215 | - |
 | conjunto | brazo_modulo.step | STEP | `cad\export\conjunto\brazo_modulo.step` | 189281 | - |
 | conjunto | carton_trupan_3mm_conjunto.dxf | DXF | `cad\export\carton_3mm\carton_trupan_3mm_conjunto.dxf` | 59416 | - |
-| conjunto | robot_planos_1a1.pdf | PDF | `cad\export\planos\robot_planos_1a1.pdf` | 81764 | - |
+| conjunto | robot_planos_1a1.pdf | PDF | `cad\export\planos\robot_planos_1a1.pdf` | 82171 | - |
 
 ## Comprobaciones
 
 | Comprobación | Resultado | Detalle |
 |---|---|---|
 | Pieza soporte_motor_izquierdo.stl | OK | STL binario, 280 triangulos, 14084 bytes |
-| Pieza soporte_motor_izquierdo.step | OK | cabecera STEP valida; 33683 bytes |
+| Pieza soporte_motor_izquierdo.step | OK | cabecera STEP valida; 33703 bytes |
 | Pieza soporte_motor_derecho.stl | OK | STL binario, 406 triangulos, 20384 bytes |
-| Pieza soporte_motor_derecho.step | OK | cabecera STEP valida; 36126 bytes |
+| Pieza soporte_motor_derecho.step | OK | cabecera STEP valida; 36142 bytes |
 | Pieza torre_hombro.stl | OK | STL binario, 752 triangulos, 37684 bytes |
 | Pieza torre_hombro.step | OK | cabecera STEP valida; 13632 bytes |
 | Pieza yugo_hombro.stl | OK | STL binario, 1482 triangulos, 74184 bytes |
@@ -91,11 +91,11 @@ Fecha: 2026-12-12T11:17:06
 | Placa pared_trasera.dxf | OK | 2 entidades, 43991 bytes |
 | Placa bandeja_placa.dxf | OK | 7 entidades, 47204 bytes |
 | Lamina DXF conjunta | OK | 24 entidades, 59416 bytes |
-| Conjunto robot_completo.step | OK | cabecera STEP valida; 2121718 bytes |
+| Conjunto robot_completo.step | OK | cabecera STEP valida; 2121796 bytes |
 | Conjunto robot_completo.stl | OK | STL binario, 10816 triangulos, 540884 bytes |
-| Conjunto chasis_carton.step | OK | cabecera STEP valida; 1691137 bytes |
+| Conjunto chasis_carton.step | OK | cabecera STEP valida; 1691215 bytes |
 | Conjunto brazo_modulo.step | OK | cabecera STEP valida; 189281 bytes |
-| PDF tecnico 1:1 | OK | 10 laminas detectadas de 10; 81764 bytes |
+| PDF tecnico 1:1 | OK | 10 laminas detectadas de 10; 82171 bytes |
 
 ## Pendientes de verificación física
 

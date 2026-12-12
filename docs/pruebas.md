@@ -33,7 +33,7 @@ Reglas:
 | Pelota | Ø57 mm, ≈50 g | | Calibre / balanza | Pendiente |
 | Hueco inferior | Ø100 mm a 430 mm | | Calibre / cinta | Pendiente |
 | Hueco superior | Ø70 mm a 540 mm | | Calibre / cinta | Pendiente |
-| Rueda motriz | Ø65 mm | | Calibre | Pendiente |
+| Rueda motriz | Ø70 × 30 mm | | Calibre | Pendiente |
 | Rueda loca | Ø24 mm | | Calibre | Pendiente |
 | Eslabón hombro–codo | 230 mm | | Calibre | Pendiente |
 | Eslabón codo–muñeca | 230 mm | | Calibre | Pendiente |

@@ -1,6 +1,6 @@
 # Validación CAD — Robot recogepelotas ESP32-S3
 
-Fecha: 2026-12-12T11:16:28
+Fecha: 2026-12-12T16:09:50
 
 ## Resumen
 
@@ -23,9 +23,9 @@ Fecha: 2026-12-12T11:16:28
 
 | Variante | Dimensiones (mm) | Mayor (mm) | Límite (mm) | Déficit (mm) | Cumple |
 |---|---|---:|---:|---:|---|
-| chasis guardado | 244.0 x 206.0 x 132.0 | 244.0 | 250 | 0.0 | sí |
-| brazo montado | 258.2 x 258.5 x 257.3 | 258.5 | 250 | 8.5 | no (informativo) |
-| brazo montado con pinza | 258.2 x 258.5 x 257.3 | 258.5 | 250 | 8.5 | no (informativo) |
+| chasis guardado | 244.0 x 214.0 x 132.0 | 244.0 | 250 | 0.0 | sí |
+| brazo montado | 258.2 x 262.5 x 257.3 | 262.5 | 250 | 12.5 | no (informativo) |
+| brazo montado con pinza | 258.2 x 262.5 x 257.3 | 262.5 | 250 | 12.5 | no (informativo) |
 
 ## Cámara
 
@@ -40,11 +40,11 @@ Fecha: 2026-12-12T11:16:28
 
 - Modo: **carton**; pose: **TRANSPORTE** (q1=115.77°, q2=-132.74°, q3=16.97°).
 - Inclinación de cámara: **26.64°**.
-- Envolvente: **313.6 × 206.0 × 335.0 mm**; volumen 1238145 mm³.
+- Envolvente: **313.6 × 214.0 × 335.0 mm**; volumen 1296500 mm³.
 
 | Módulo | Dimensiones (mm) |
 |---|---|
-| chasis | 244.0 × 206.0 × 132.0 |
+| chasis | 244.0 × 214.0 × 132.0 |
 | brazo desmontado | 208.2 × 216.4 × 165.3 |
 | camara | 34.6 × 52.6 × 39.9 |
 
@@ -66,7 +66,7 @@ Fecha: 2026-12-12T11:16:28
 ## Hallazgos
 
 - **Configuración de guardado aprobada (opción 1)**: chasis sin
-  brazo, 244,0 × 206,0 × 132,0 mm. El collar del acople añade
+  brazo, 244,0 × 214,0 × 132,0 mm. El collar del acople añade
   7 mm sobre los 125 mm anteriores; sigue cumpliendo el cubo de
   250 mm.
 - **Brazo de 2 × 230 mm conservado**: se guarda como módulo
@@ -150,7 +150,7 @@ PCA9685 a 6 V y riel de 8-10 A.
 | Parámetros | Alcance hueco_inferior | OK | 329.8 mm de 460 mm (margen 130.2 mm) |
 | Parámetros | Alcance hueco_superior | OK | 437.4 mm de 460 mm (margen 22.6 mm) |
 | Parámetros | Altura de recogida | OK | centro a 27.5 mm frente a radio 28.5 mm (desviación 1.0 mm) |
-| Parámetros | Chasis dentro de 250 mm | OK | configuración de guardado: chasis sin brazo; mayor dimensión 244 mm de 250 mm (244 x 206 x 132); el brazo montado se reporta aparte |
+| Parámetros | Chasis dentro de 250 mm | OK | configuración de guardado: chasis sin brazo; mayor dimensión 244 mm de 250 mm (244 x 214 x 132); el brazo montado se reporta aparte |
 | Parámetros | Acople rápido del brazo | OK | brida Ø36 mm, collar Ø44 mm, eje Ø7.6 mm, juego 0.2 mm; el brazo se guarda separado |
 | Parámetros | Pinza dentro del hueco Ø70 | OK | holgura radial 2.5 mm con radio exterior 32.5 mm; mínimo 2.0 mm |
 | Parámetros | Apertura de la pinza | OK | agarre 59 mm entre pelota 57 mm y apertura completa 75 mm |
@@ -199,13 +199,13 @@ PCA9685 a 6 V y riel de 8-10 A.
 | Acople rápido | Interfaz de desmontaje del brazo | OK | brida Ø36 mm dentro de collar Ø44 mm; eje Ø7.6 mm; pasador Ø3.2 mm; juego radial 0.2 mm |
 | Acople rápido | Pared del collar | OK | 4.0 mm de pared; mínimo 4.0 mm (radio del alojamiento) |
 | Acople rápido | Holgura del eje en el alojamiento | OK | 0.20 mm radiales; juego exigido 0.2 mm |
-| Plegado | Chasis guardado (configuración aprobada) | OK | 244.0 x 206.0 x 132.0 mm; mayor 244.0 mm de 250 mm. Configuración: chasis con brazo desmontado por acople rápido |
-| Plegado | Brazo montado (informativo, no es guardado) | OK | 258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. No es la configuración de guardado: el brazo se desmonta y se guarda como módulo separado |
+| Plegado | Chasis guardado (configuración aprobada) | OK | 244.0 x 214.0 x 132.0 mm; mayor 244.0 mm de 250 mm. Configuración: chasis con brazo desmontado por acople rápido |
+| Plegado | Brazo montado (informativo, no es guardado) | OK | 258.2 x 262.5 x 257.3 mm; mayor 262.5 mm. No es la configuración de guardado: el brazo se desmonta y se guarda como módulo separado |
 | Colisiones | Plegado: brazo plegado contra chasis (montaje informativo) | OK | sin interferencia |
-| Plegado | Brazo montado con pinza (informativo, no es guardado) | OK | 258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. La pinza queda dentro de la envolvente del brazo |
+| Plegado | Brazo montado con pinza (informativo, no es guardado) | OK | 258.2 x 262.5 x 257.3 mm; mayor 262.5 mm. La pinza queda dentro de la envolvente del brazo |
 | Colisiones | Plegado: brazo plegado con pinza contra chasis (montaje informativo) | OK | sin interferencia |
 | Acople rápido | Módulo de brazo desmontado | OK | 208.2 x 216.4 x 165.3 mm; se guarda separado del chasis, sin límite de cubo |
-| Cámara | Soporte dentro del chasis | OK | X 70.0..104.6 dentro de -110.0..134.0; Y -34.7..17.9 dentro de -103.0..103.0 |
+| Cámara | Soporte dentro del chasis | OK | X 70.0..104.6 dentro de -110.0..134.0; Y -34.7..17.9 dentro de -107.0..107.0 |
 | Cámara | Altura del soporte | OK | cota superior 103.1 mm; altura del chasis 132.0 mm |
 | Cámara | Sin aumento de la envolvente del chasis | OK | cámara 70.0..104.6 x 63.2..103.1 mm; chasis -110.0..134.0 x 0..132.0 mm |
 | Cámara | Envolvente del soporte | OK | 34.6 x 52.6 x 39.9 mm; mayor 52.6 mm de 250 mm |
@@ -227,7 +227,7 @@ PCA9685 a 6 V y riel de 8-10 A.
 | Colisiones | Cámara: cámara contra pinza en HUECO_SUPERIOR | OK | sin interferencia |
 | Colisiones | Cámara: cámara contra pórtico en HUECO_INFERIOR | OK | sin interferencia |
 | Colisiones | Cámara: cámara contra pórtico en HUECO_SUPERIOR | OK | sin interferencia |
-| Conjunto | Sólido del ensamblaje completo | OK | 313.6 x 206.0 x 335.0 mm; volumen 1238145 mm³ |
+| Conjunto | Sólido del ensamblaje completo | OK | 313.6 x 214.0 x 335.0 mm; volumen 1296500 mm³ |
 | Conjunto | Subconjunto chasis | OK | presente en el ensamblaje |
 | Conjunto | Subconjunto brazo | OK | presente en el ensamblaje |
 | Conjunto | Subconjunto pinza | OK | presente en el ensamblaje |

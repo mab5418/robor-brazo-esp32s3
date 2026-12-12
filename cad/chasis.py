@@ -7,7 +7,7 @@ Dos variantes comparten las mismas cotas de :mod:`cad.params`:
 * ``impreso``: paredes de 2,4 mm sin encastres, pensadas para impresión 3D.
 
 El chasis incluye los soportes de los dos motores TT 48:1, las ruedas de
-Ø65 mm, la rueda loca delantera, la torreta del hombro a 110 mm y la bandeja
+Ø70 mm, la rueda loca delantera, la torreta del hombro a 110 mm y la bandeja
 de electrónica. Las cotas de motor y componentes son envolventes de diseño.
 """
 
@@ -239,7 +239,7 @@ def soporte_motor(signo: float) -> cq.Workplane:
 
 
 def rueda(signo: float) -> cq.Workplane:
-    """Rueda motriz de Ø65 mm con cubo."""
+    """Rueda motriz (diámetro y ancho de ``CHASIS``) con cubo."""
     y = signo * P.CHASIS.y_rueda
     z = P.CHASIS.altura_eje_rueda
     neumatico = cilindro_y(

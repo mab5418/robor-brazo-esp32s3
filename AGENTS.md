@@ -36,7 +36,7 @@ individual (35) + Informe (30)" y debe alcanzar la columna **Excelente**.
 | Distancia muñeca–centro de pelota | 65 mm |
 | Plegado | cubo de 250 × 250 × 250 mm |
 | Chasis | 220 × 148 mm, placas de trupan de 3 mm |
-| Ruedas | 65 mm, motor TT 48:1 |
+| Ruedas | 70 mm × 30 mm de ancho, motor TT 48:1 |
 
 **Prohibido** cambiar estas cotas sin presentar primero el cálculo y la
 justificación. Toda medida geométrica vive en `cad/params.py`; no se admiten
@@ -50,7 +50,7 @@ cotas "mágicas" repartidas en los módulos.
 - El plegado debe validarse con el *bounding box* del ensamblaje, no a ojo.
 - **Guardado aprobado (etapa 2):** el chasis se guarda sin el brazo. El brazo
   de 2 × 230 mm es un módulo separado con acople rápido en el hombro. El cubo
-  de 250 mm se aplica al chasis (244 × 206 × 132 mm con el collar del acople);
+  de 250 mm se aplica al chasis (244 × 214 × 132 mm con el collar del acople);
   el brazo montado mide 258,5 mm y se reporta como informativo, no como
   configuración de guardado.
 - **Etapa 2 cerrada con pendientes físicos:** `cad/camara.py` y

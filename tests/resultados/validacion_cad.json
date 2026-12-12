@@ -1,6 +1,6 @@
 {
   "resumen": {
-    "fecha": "2026-12-12T11:16:28",
+    "fecha": "2026-12-12T16:09:50",
     "total": 100,
     "criticos": 95,
     "fallos_criticos": 0,
@@ -110,7 +110,7 @@
     "chasis_guardado": {
       "dimensiones": [
         244.0,
-        206.0,
+        214.0,
         132.0
       ],
       "mayor": 244.0,
@@ -122,25 +122,25 @@
     "brazo_montado": {
       "dimensiones": [
         258.2,
-        258.5,
+        262.5,
         257.3
       ],
-      "mayor": 258.5,
+      "mayor": 262.5,
       "limite": 250.0,
       "cumple": false,
-      "deficit": 8.5,
+      "deficit": 12.5,
       "guardado": false
     },
     "brazo_montado_con_pinza": {
       "dimensiones": [
         258.2,
-        258.5,
+        262.5,
         257.3
       ],
-      "mayor": 258.5,
+      "mayor": 262.5,
       "limite": 250.0,
       "cumple": false,
-      "deficit": 8.5,
+      "deficit": 12.5,
       "guardado": false
     }
   },
@@ -193,14 +193,14 @@
     "inclinacion_camara_deg": 26.64,
     "dimensiones_mm": [
       313.6,
-      206.0,
+      214.0,
       335.0
     ],
-    "volumen_mm3": 1238144.6,
+    "volumen_mm3": 1296499.7,
     "modulos_mm": {
       "chasis": [
         244.0,
-        206.0,
+        214.0,
         132.0
       ],
       "brazo_desmontado": [
@@ -656,7 +656,7 @@
       "nombre": "Chasis dentro de 250 mm",
       "correcto": true,
       "critico": true,
-      "detalle": "configuración de guardado: chasis sin brazo; mayor dimensión 244 mm de 250 mm (244 x 206 x 132); el brazo montado se reporta aparte",
+      "detalle": "configuración de guardado: chasis sin brazo; mayor dimensión 244 mm de 250 mm (244 x 214 x 132); el brazo montado se reporta aparte",
       "datos": {}
     },
     {
@@ -1187,11 +1187,11 @@
       "nombre": "Chasis guardado (configuración aprobada)",
       "correcto": true,
       "critico": true,
-      "detalle": "244.0 x 206.0 x 132.0 mm; mayor 244.0 mm de 250 mm. Configuración: chasis con brazo desmontado por acople rápido",
+      "detalle": "244.0 x 214.0 x 132.0 mm; mayor 244.0 mm de 250 mm. Configuración: chasis con brazo desmontado por acople rápido",
       "datos": {
         "dimensiones": [
           244.0,
-          206.0,
+          214.0,
           132.0
         ],
         "mayor": 244.0,
@@ -1206,17 +1206,17 @@
       "nombre": "Brazo montado (informativo, no es guardado)",
       "correcto": true,
       "critico": false,
-      "detalle": "258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. No es la configuración de guardado: el brazo se desmonta y se guarda como módulo separado",
+      "detalle": "258.2 x 262.5 x 257.3 mm; mayor 262.5 mm. No es la configuración de guardado: el brazo se desmonta y se guarda como módulo separado",
       "datos": {
         "dimensiones": [
           258.2,
-          258.5,
+          262.5,
           257.3
         ],
-        "mayor": 258.5,
+        "mayor": 262.5,
         "limite": 250.0,
         "cumple": false,
-        "deficit": 8.5,
+        "deficit": 12.5,
         "guardado": false
       }
     },
@@ -1235,17 +1235,17 @@
       "nombre": "Brazo montado con pinza (informativo, no es guardado)",
       "correcto": true,
       "critico": false,
-      "detalle": "258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. La pinza queda dentro de la envolvente del brazo",
+      "detalle": "258.2 x 262.5 x 257.3 mm; mayor 262.5 mm. La pinza queda dentro de la envolvente del brazo",
       "datos": {
         "dimensiones": [
           258.2,
-          258.5,
+          262.5,
           257.3
         ],
-        "mayor": 258.5,
+        "mayor": 262.5,
         "limite": 250.0,
         "cumple": false,
-        "deficit": 8.5,
+        "deficit": 12.5,
         "guardado": false
       }
     },
@@ -1279,7 +1279,7 @@
       "nombre": "Soporte dentro del chasis",
       "correcto": true,
       "critico": true,
-      "detalle": "X 70.0..104.6 dentro de -110.0..134.0; Y -34.7..17.9 dentro de -103.0..103.0",
+      "detalle": "X 70.0..104.6 dentro de -110.0..134.0; Y -34.7..17.9 dentro de -107.0..107.0",
       "datos": {
         "x": [
           70.0,
@@ -1511,14 +1511,14 @@
       "nombre": "Sólido del ensamblaje completo",
       "correcto": true,
       "critico": true,
-      "detalle": "313.6 x 206.0 x 335.0 mm; volumen 1238145 mm³",
+      "detalle": "313.6 x 214.0 x 335.0 mm; volumen 1296500 mm³",
       "datos": {
         "dimensiones": [
           313.6,
-          206.0,
+          214.0,
           335.0
         ],
-        "volumen_mm3": 1238144.6
+        "volumen_mm3": 1296499.7
       }
     },
     {

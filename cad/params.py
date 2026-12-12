@@ -174,8 +174,12 @@ class Chasis:
     ancho: float = 148.0
     alto_interior: float = 42.0
     espesor_placa: float = 3.0
-    rueda_diametro: float = 65.0
-    rueda_ancho: float = 26.0
+    #: Ruedas reales del equipo: Ø70 × 30 mm (antes Ø65 × 26 mm).
+    #: Cálculo: el eje del motor sube a r = 35 mm (antes 32,5 mm) dentro del
+    #: chasis; placas, hombro (110 mm) y rueda loca no cambian. Ancho total
+    #: 148 + 2·(30 + 3) = 214 mm < 250 mm del cubo de guardado.
+    rueda_diametro: float = 70.0
+    rueda_ancho: float = 30.0
     altura_eje_hombro: float = 110.0
     #: Borde inferior de la placa base sobre el suelo.
     altura_placa_inferior: float = 12.0
@@ -297,7 +301,7 @@ class Componente:
 class Traccion:
     """Conjunto motriz y odometría."""
 
-    rueda_diametro: float = 65.0
+    rueda_diametro: float = 70.0  # igual que CHASIS.rueda_diametro
     relacion_motor: float = 48.0
     #: Pulsos por vuelta de rueda: 20 ranuras × 48 de reducción.
     #: Valor teórico pendiente de calibración experimental (``docs/calibracion.md``).

@@ -11,7 +11,7 @@ agarra y la deposita en uno de los dos huecos de un arco vertical (Ø100 mm a
 - **Interfaces:** dos páginas web independientes servidas por la ESP32
   (`/vehiculo` y `/mecanismo`) con streaming de cámara.
 - **Mecanismo:** torreta, hombro, codo (DS3225), muñeca (MG996R) y pinza (MG90S).
-- **Guardado:** chasis sin brazo (244 × 206 × 132 mm) y brazo de 2 × 230 mm
+- **Guardado:** chasis sin brazo (244 × 214 × 132 mm) y brazo de 2 × 230 mm
   como módulo separado con acople rápido en el hombro.
 
 ## Estructura

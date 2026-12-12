@@ -844,7 +844,7 @@ def escribir_markdown(informe: dict) -> Path:
             "## Hallazgos",
             "",
             "- **Configuración de guardado aprobada (opción 1)**: chasis sin",
-            "  brazo, 244,0 × 206,0 × 132,0 mm. El collar del acople añade",
+            "  brazo, 244,0 × 214,0 × 132,0 mm. El collar del acople añade",
             "  7 mm sobre los 125 mm anteriores; sigue cumpliendo el cubo de",
             "  250 mm.",
             "- **Brazo de 2 × 230 mm conservado**: se guarda como módulo",

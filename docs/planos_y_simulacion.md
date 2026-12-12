@@ -62,7 +62,7 @@ articulares de `cad/params.py`. La validación completa está en
 ![Chasis guardado](../cad/export/simulacion/chasis_guardado.png)
 
 Configuración aprobada: **chasis sin brazo**, dentro del cubo de 250 mm. El
-collar del acople añade altura; el chasis mide 244,0 × 206,0 × 132,0 mm.
+collar del acople añade altura; el chasis mide 244,0 × 214,0 × 132,0 mm.
 
 ### Brazo desmontado
 

@@ -21,7 +21,7 @@ tiene acceso al taller y a los componentes físicos.
 | Muñeca–centro de pelota | 65 mm |
 | Plegado | cubo de 250 mm (chasis sin brazo) |
 | Chasis | 220 × 148 mm, trupan de 3 mm |
-| Ruedas | Ø65 mm, motor TT 48:1 |
+| Ruedas | Ø70 × 30 mm, motor TT 48:1 |
 
 No cambiar estas cotas sin presentar antes el cálculo y la justificación. Toda
 medida geométrica vive en `cad/params.py`.
@@ -143,7 +143,7 @@ bandeja.
 
 1. Montar los dos soportes de motor impresos en las paredes laterales.
 2. Introducir los TT 48:1 y comprobar que el eje queda alineado con la ventana.
-3. Montar las ruedas de Ø65 mm.
+3. Montar las ruedas de Ø70 mm.
 4. Montar la horquilla y la rueda loca delantera de Ø24 mm.
 5. Comprobar que las ruedas giran libres y que el chasis apoya en sus tres
    puntos.
@@ -299,7 +299,7 @@ Estos valores ya están validados en `tests/resultados/validacion_cad.md`:
 | Alcance máximo del brazo | 460 mm |
 | Distancia hombro–muñeca en HUECO_INFERIOR | 329,9 mm |
 | Distancia hombro–muñeca en HUECO_SUPERIOR | 437,4 mm |
-| Chasis guardado | 244,0 × 206,0 × 132,0 mm |
+| Chasis guardado | 244,0 × 214,0 × 132,0 mm |
 | Brazo montado (informativo) | 258,5 mm mayor; no es la configuración de guardado |
 
 Si una medición real contradice estos valores, **no** modificar el CAD a ciegas:

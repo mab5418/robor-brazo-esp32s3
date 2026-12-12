@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-12T11:17:41",
+  "fecha": "2026-12-12T16:10:53",
   "resumen": {
     "poses": 4,
     "imagenes": 7,
@@ -31,7 +31,7 @@
       "altura_muneca_mm": 55.0,
       "angulo_pinza_deg": -25.0,
       "archivo": "cad/export/simulacion/pose_recogida.png",
-      "bytes": 48170,
+      "bytes": 48571,
       "con_arco": false
     },
     {
@@ -55,7 +55,7 @@
       "altura_muneca_mm": 250.0,
       "angulo_pinza_deg": 0.0,
       "archivo": "cad/export/simulacion/pose_transporte.png",
-      "bytes": 51185,
+      "bytes": 51605,
       "con_arco": false
     },
     {
@@ -79,7 +79,7 @@
       "altura_muneca_mm": 430.0,
       "angulo_pinza_deg": 0.0,
       "archivo": "cad/export/simulacion/pose_hueco_inferior.png",
-      "bytes": 71333,
+      "bytes": 71771,
       "con_arco": true
     },
     {
@@ -103,7 +103,7 @@
       "altura_muneca_mm": 540.0,
       "angulo_pinza_deg": 0.0,
       "archivo": "cad/export/simulacion/pose_hueco_superior.png",
-      "bytes": 71273,
+      "bytes": 71717,
       "con_arco": true
     }
   ],
@@ -111,7 +111,7 @@
     {
       "nombre": "chasis_guardado",
       "archivo": "cad/export/simulacion/chasis_guardado.png",
-      "bytes": 66729
+      "bytes": 68590
     },
     {
       "nombre": "brazo_modulo",
@@ -122,7 +122,7 @@
   "secuencia": {
     "nombre": "secuencia_movimiento",
     "archivo": "cad/export/simulacion/secuencia_movimiento.gif",
-    "bytes": 372275,
+    "bytes": 391707,
     "fotogramas": 31,
     "fps": 8,
     "poses": [
@@ -135,7 +135,7 @@
   "comparativa": {
     "nombre": "comparativa_poses",
     "archivo": "cad/export/simulacion/comparativa_poses.png",
-    "bytes": 188142,
+    "bytes": 189180,
     "tamano_px": [
       2436,
       1894
@@ -149,12 +149,12 @@
     },
     {
       "archivo": "cad/export/simulacion/chasis_guardado.png",
-      "bytes": 66729,
+      "bytes": 68590,
       "tipo": "png"
     },
     {
       "archivo": "cad/export/simulacion/comparativa_poses.png",
-      "bytes": 188142,
+      "bytes": 189180,
       "tipo": "png"
     },
     {
@@ -164,27 +164,27 @@
     },
     {
       "archivo": "cad/export/simulacion/pose_hueco_inferior.png",
-      "bytes": 71333,
+      "bytes": 71771,
       "tipo": "png"
     },
     {
       "archivo": "cad/export/simulacion/pose_hueco_superior.png",
-      "bytes": 71273,
+      "bytes": 71717,
       "tipo": "png"
     },
     {
       "archivo": "cad/export/simulacion/pose_recogida.png",
-      "bytes": 48170,
+      "bytes": 48571,
       "tipo": "png"
     },
     {
       "archivo": "cad/export/simulacion/pose_transporte.png",
-      "bytes": 51185,
+      "bytes": 51605,
       "tipo": "png"
     },
     {
       "archivo": "cad/export/simulacion/secuencia_movimiento.gif",
-      "bytes": 372275,
+      "bytes": 391707,
       "tipo": "gif"
     }
   ],
@@ -193,31 +193,31 @@
       "nombre": "Imagen pose_recogida.png",
       "correcto": true,
       "critico": true,
-      "detalle": "1200x900 px, 48170 bytes"
+      "detalle": "1200x900 px, 48571 bytes"
     },
     {
       "nombre": "Imagen pose_transporte.png",
       "correcto": true,
       "critico": true,
-      "detalle": "1200x900 px, 51185 bytes"
+      "detalle": "1200x900 px, 51605 bytes"
     },
     {
       "nombre": "Imagen pose_hueco_inferior.png",
       "correcto": true,
       "critico": true,
-      "detalle": "1200x900 px, 71333 bytes"
+      "detalle": "1200x900 px, 71771 bytes"
     },
     {
       "nombre": "Imagen pose_hueco_superior.png",
       "correcto": true,
       "critico": true,
-      "detalle": "1200x900 px, 71273 bytes"
+      "detalle": "1200x900 px, 71717 bytes"
     },
     {
       "nombre": "Imagen chasis_guardado.png",
       "correcto": true,
       "critico": true,
-      "detalle": "1200x900 px, 66729 bytes"
+      "detalle": "1200x900 px, 68590 bytes"
     },
     {
       "nombre": "Imagen brazo_modulo.png",
@@ -229,13 +229,13 @@
       "nombre": "Imagen comparativa_poses.png",
       "correcto": true,
       "critico": true,
-      "detalle": "2436x1894 px, 188142 bytes"
+      "detalle": "2436x1894 px, 189180 bytes"
     },
     {
       "nombre": "Secuencia GIF",
       "correcto": true,
       "critico": true,
-      "detalle": "31 cuadros, 372275 bytes"
+      "detalle": "31 cuadros, 391707 bytes"
     },
     {
       "nombre": "Galería HTML con enlaces de fabricación",
@@ -259,7 +259,7 @@
       "nombre": "PDF técnico disponible",
       "correcto": true,
       "critico": true,
-      "detalle": "81764 bytes"
+      "detalle": "82171 bytes"
     },
     {
       "nombre": "Alcance RECOGIDA",

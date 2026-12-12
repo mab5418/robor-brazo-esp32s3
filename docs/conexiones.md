@@ -15,7 +15,7 @@ ni cotas nuevas.
 |---|---|---|---|
 | ESP32-S3-WROOM-1 N16R8 + OV3660 | Control, visión y web | 5,0 V placa / 3,3 V lógica | §3, §7 |
 | TB6612FNG | Puente H de los motores | VCC 3,3 V; VM 5,5 V | §4 |
-| 2 × motor TT 48:1 con rueda Ø65 mm | Tracción diferencial | 5,5 V | §4 |
+| 2 × motor TT 48:1 con rueda Ø70 mm | Tracción diferencial | 5,5 V | §4 |
 | 2 × encoder HC-020K / F249 | Odometría | 3,3 V | §5 |
 | PCA9685 | Generación de PWM para servos | VCC 3,3 V; V+ 6,0 V | §6 |
 | Servo de torreta 15 kg·cm | Guiñada | 6,0 V | §6 |

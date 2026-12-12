@@ -1,6 +1,6 @@
 # Simulación 3D — Robot recogepelotas ESP32-S3
 
-Fecha: 2026-12-12T11:17:41
+Fecha: 2026-12-12T16:10:53
 
 ## Resumen
 
@@ -28,31 +28,31 @@ Fecha: 2026-12-12T11:17:41
 | Archivo | Tipo | Bytes |
 |---|---|---:|
 | `cad/export/simulacion/brazo_modulo.png` | png | 47703 |
-| `cad/export/simulacion/chasis_guardado.png` | png | 66729 |
-| `cad/export/simulacion/comparativa_poses.png` | png | 188142 |
+| `cad/export/simulacion/chasis_guardado.png` | png | 68590 |
+| `cad/export/simulacion/comparativa_poses.png` | png | 189180 |
 | `cad/export/simulacion/index.html` | html | 10890 |
-| `cad/export/simulacion/pose_hueco_inferior.png` | png | 71333 |
-| `cad/export/simulacion/pose_hueco_superior.png` | png | 71273 |
-| `cad/export/simulacion/pose_recogida.png` | png | 48170 |
-| `cad/export/simulacion/pose_transporte.png` | png | 51185 |
-| `cad/export/simulacion/secuencia_movimiento.gif` | gif | 372275 |
+| `cad/export/simulacion/pose_hueco_inferior.png` | png | 71771 |
+| `cad/export/simulacion/pose_hueco_superior.png` | png | 71717 |
+| `cad/export/simulacion/pose_recogida.png` | png | 48571 |
+| `cad/export/simulacion/pose_transporte.png` | png | 51605 |
+| `cad/export/simulacion/secuencia_movimiento.gif` | gif | 391707 |
 
 ## Comprobaciones
 
 | Comprobación | Resultado | Detalle |
 |---|---|---|
-| Imagen pose_recogida.png | OK | 1200x900 px, 48170 bytes |
-| Imagen pose_transporte.png | OK | 1200x900 px, 51185 bytes |
-| Imagen pose_hueco_inferior.png | OK | 1200x900 px, 71333 bytes |
-| Imagen pose_hueco_superior.png | OK | 1200x900 px, 71273 bytes |
-| Imagen chasis_guardado.png | OK | 1200x900 px, 66729 bytes |
+| Imagen pose_recogida.png | OK | 1200x900 px, 48571 bytes |
+| Imagen pose_transporte.png | OK | 1200x900 px, 51605 bytes |
+| Imagen pose_hueco_inferior.png | OK | 1200x900 px, 71771 bytes |
+| Imagen pose_hueco_superior.png | OK | 1200x900 px, 71717 bytes |
+| Imagen chasis_guardado.png | OK | 1200x900 px, 68590 bytes |
 | Imagen brazo_modulo.png | OK | 1200x900 px, 47703 bytes |
-| Imagen comparativa_poses.png | OK | 2436x1894 px, 188142 bytes |
-| Secuencia GIF | OK | 31 cuadros, 372275 bytes |
+| Imagen comparativa_poses.png | OK | 2436x1894 px, 189180 bytes |
+| Secuencia GIF | OK | 31 cuadros, 391707 bytes |
 | Galería HTML con enlaces de fabricación | OK | incluye enlaces a STL, DXF y PDF |
 | STL de impresión disponibles | OK | 12 de 12 archivos en cad/export/piezas_3d/ |
 | DXF de trupan disponibles | OK | 8 archivos en cad/export/carton_3mm/ (7 placas + lámina conjunta) |
-| PDF técnico disponible | OK | 81764 bytes |
+| PDF técnico disponible | OK | 82171 bytes |
 | Alcance RECOGIDA | OK | 159.8 mm de 460 mm |
 | Alcance TRANSPORTE | OK | 184.4 mm de 460 mm |
 | Alcance HUECO_INFERIOR | OK | 329.9 mm de 460 mm |

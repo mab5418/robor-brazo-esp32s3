@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-12T11:17:06",
+  "fecha": "2026-12-12T16:10:13",
   "resumen": {
     "piezas_impresas": 12,
     "piezas_carton": 7,
@@ -32,7 +32,7 @@
       "proceso": "impresion",
       "formato": "STEP",
       "ruta": "cad\\export\\piezas_3d\\soporte_motor_izquierdo.step",
-      "bytes": 33683,
+      "bytes": 33703,
       "dimensiones_mm": [
         74.0,
         50.0,
@@ -62,7 +62,7 @@
       "proceso": "impresion",
       "formato": "STEP",
       "ruta": "cad\\export\\piezas_3d\\soporte_motor_derecho.step",
-      "bytes": 36126,
+      "bytes": 36142,
       "dimensiones_mm": [
         74.0,
         50.0,
@@ -482,7 +482,7 @@
       "proceso": "conjunto",
       "formato": "STEP",
       "ruta": "cad\\export\\conjunto\\robot_completo.step",
-      "bytes": 2121718,
+      "bytes": 2121796,
       "dimensiones_mm": [],
       "material": "",
       "notas": "Archivo de referencia del ensamblaje"
@@ -504,7 +504,7 @@
       "proceso": "conjunto",
       "formato": "STEP",
       "ruta": "cad\\export\\conjunto\\chasis_carton.step",
-      "bytes": 1691137,
+      "bytes": 1691215,
       "dimensiones_mm": [],
       "material": "",
       "notas": "Archivo de referencia del ensamblaje"
@@ -537,7 +537,7 @@
       "proceso": "conjunto",
       "formato": "PDF",
       "ruta": "cad\\export\\planos\\robot_planos_1a1.pdf",
-      "bytes": 81764,
+      "bytes": 82171,
       "dimensiones_mm": [],
       "material": "",
       "notas": "Archivo de referencia del ensamblaje"
@@ -554,7 +554,7 @@
       "nombre": "Pieza soporte_motor_izquierdo.step",
       "correcto": true,
       "critico": true,
-      "detalle": "cabecera STEP valida; 33683 bytes"
+      "detalle": "cabecera STEP valida; 33703 bytes"
     },
     {
       "nombre": "Pieza soporte_motor_derecho.stl",
@@ -566,7 +566,7 @@
       "nombre": "Pieza soporte_motor_derecho.step",
       "correcto": true,
       "critico": true,
-      "detalle": "cabecera STEP valida; 36126 bytes"
+      "detalle": "cabecera STEP valida; 36142 bytes"
     },
     {
       "nombre": "Pieza torre_hombro.stl",
@@ -740,7 +740,7 @@
       "nombre": "Conjunto robot_completo.step",
       "correcto": true,
       "critico": true,
-      "detalle": "cabecera STEP valida; 2121718 bytes"
+      "detalle": "cabecera STEP valida; 2121796 bytes"
     },
     {
       "nombre": "Conjunto robot_completo.stl",
@@ -752,7 +752,7 @@
       "nombre": "Conjunto chasis_carton.step",
       "correcto": true,
       "critico": true,
-      "detalle": "cabecera STEP valida; 1691137 bytes"
+      "detalle": "cabecera STEP valida; 1691215 bytes"
     },
     {
       "nombre": "Conjunto brazo_modulo.step",
@@ -764,7 +764,7 @@
       "nombre": "PDF tecnico 1:1",
       "correcto": true,
       "critico": true,
-      "detalle": "10 laminas detectadas de 10; 81764 bytes"
+      "detalle": "10 laminas detectadas de 10; 82171 bytes"
     }
   ],
   "pendientes": [
