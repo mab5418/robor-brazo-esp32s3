@@ -1,0 +1,1687 @@
+{
+  "resumen": {
+    "fecha": "2026-12-12T10:31:43",
+    "total": 100,
+    "criticos": 95,
+    "fallos_criticos": 0,
+    "avisos": 0,
+    "pendientes": 10,
+    "listo": true
+  },
+  "poses": {
+    "RECOGIDA": {
+      "pose": "RECOGIDA",
+      "valida": true,
+      "q1": 49.54,
+      "q2": -139.35,
+      "q3": 64.81,
+      "tool_exacto": -25.0,
+      "distancia": 159.77,
+      "codo": [
+        149.25,
+        0.0,
+        285.0
+      ],
+      "muneca": [
+        150.0,
+        0.0,
+        55.0
+      ],
+      "pelota": [
+        208.91,
+        0.0,
+        27.53
+      ]
+    },
+    "TRANSPORTE": {
+      "pose": "TRANSPORTE",
+      "valida": true,
+      "q1": 115.77,
+      "q2": -132.74,
+      "q3": 16.97,
+      "tool_exacto": 2.842170943040401e-14,
+      "distancia": 184.39,
+      "codo": [
+        -99.99,
+        -0.0,
+        317.13
+      ],
+      "muneca": [
+        120.0,
+        0.0,
+        250.0
+      ],
+      "pelota": [
+        185.0,
+        0.0,
+        250.0
+      ]
+    },
+    "HUECO_INFERIOR": {
+      "pose": "HUECO_INFERIOR",
+      "valida": true,
+      "q1": 120.15,
+      "q2": -88.38,
+      "q3": -31.78,
+      "tool_exacto": -1.4210854715202004e-14,
+      "distancia": 329.85,
+      "codo": [
+        -115.53,
+        -0.0,
+        308.88
+      ],
+      "muneca": [
+        80.0,
+        0.0,
+        430.0
+      ],
+      "pelota": [
+        145.0,
+        0.0,
+        430.0
+      ]
+    },
+    "HUECO_SUPERIOR": {
+      "pose": "HUECO_SUPERIOR",
+      "valida": true,
+      "q1": 97.5,
+      "q2": -36.09,
+      "q3": -61.42,
+      "tool_exacto": 0.0,
+      "distancia": 437.38,
+      "codo": [
+        -30.04,
+        -0.0,
+        338.03
+      ],
+      "muneca": [
+        80.0,
+        0.0,
+        540.0
+      ],
+      "pelota": [
+        145.0,
+        0.0,
+        540.0
+      ]
+    }
+  },
+  "plegado": {
+    "chasis_guardado": {
+      "dimensiones": [
+        244.0,
+        206.0,
+        132.0
+      ],
+      "mayor": 244.0,
+      "limite": 250.0,
+      "cumple": true,
+      "deficit": 0.0,
+      "guardado": true
+    },
+    "brazo_montado": {
+      "dimensiones": [
+        258.2,
+        258.5,
+        257.3
+      ],
+      "mayor": 258.5,
+      "limite": 250.0,
+      "cumple": false,
+      "deficit": 8.5,
+      "guardado": false
+    },
+    "brazo_montado_con_pinza": {
+      "dimensiones": [
+        258.2,
+        258.5,
+        257.3
+      ],
+      "mayor": 258.5,
+      "limite": 250.0,
+      "cumple": false,
+      "deficit": 8.5,
+      "guardado": false
+    }
+  },
+  "camara": {
+    "base_mm": [
+      30.0,
+      52.35,
+      2.4
+    ],
+    "pivote_mm": [
+      85.0,
+      0.0,
+      89.69
+    ],
+    "angulo_nominal_deg": 26.64,
+    "placa_lado_mm": 30.0,
+    "volumen_camara_mm": [
+      12.0,
+      30.0,
+      30.0
+    ],
+    "servo_provisional_mm": [
+      23.0,
+      12.0,
+      29.0
+    ],
+    "pendientes": [
+      "FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión.",
+      "Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real.",
+      "Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real.",
+      "Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen.",
+      "Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware.",
+      "Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros.",
+      "Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes."
+    ],
+    "dimensiones_mm": [
+      34.6,
+      52.6,
+      39.9
+    ],
+    "altura_max_mm": 103.1,
+    "dentro_chasis": true
+  },
+  "conjunto": {
+    "modo": "carton",
+    "pose": "TRANSPORTE",
+    "q1": 115.77,
+    "q2": -132.74,
+    "q3": 16.97,
+    "inclinacion_camara_deg": 26.64,
+    "dimensiones_mm": [
+      313.6,
+      206.0,
+      335.0
+    ],
+    "volumen_mm3": 1238144.6,
+    "modulos_mm": {
+      "chasis": [
+        244.0,
+        206.0,
+        132.0
+      ],
+      "brazo_desmontado": [
+        208.2,
+        216.4,
+        165.3
+      ],
+      "camara": [
+        34.6,
+        52.6,
+        39.9
+      ]
+    },
+    "pendientes": [
+      "FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión.",
+      "Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real.",
+      "Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real.",
+      "Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen.",
+      "Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware.",
+      "Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros.",
+      "Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes.",
+      "Verificar en banco que el brazo y la pinza no interfieren con el soporte de cámara al girar la torreta ±90° en todas las poses.",
+      "Comprobar el apriete del acople rápido y el juego radial de 0,2 mm con las piezas impresas.",
+      "Confirmar que los dos tornillos M3 del soporte de cámara no tocan la electrónica de la bandeja."
+    ],
+    "nombres": [
+      "brazo",
+      "brazo/acople_rapido",
+      "brazo/disco_codo",
+      "brazo/disco_hombro",
+      "brazo/disco_muneca",
+      "brazo/eslabon_codo_muneca",
+      "brazo/eslabon_hombro_codo",
+      "chasis",
+      "chasis/bandeja_electronica",
+      "chasis/bateria_protoboard",
+      "chasis/motor_derecha",
+      "chasis/motor_izquierda",
+      "chasis/pared_delantera",
+      "chasis/pared_lateral_derecha",
+      "chasis/pared_lateral_izquierda",
+      "chasis/pared_trasera",
+      "chasis/placa_base",
+      "chasis/placa_superior",
+      "chasis/rueda_derecha",
+      "chasis/rueda_izquierda",
+      "chasis/rueda_loca",
+      "chasis/servo_hombro",
+      "chasis/soporte_motor_derecha",
+      "chasis/soporte_motor_izquierda",
+      "chasis/torre_hombro",
+      "chasis/yugo_hombro",
+      "pinza",
+      "pinza/mordazas",
+      "pinza/palma",
+      "pinza/servo_mg90s",
+      "robot_carton",
+      "soporte_camara",
+      "soporte_camara/base_camara",
+      "soporte_camara/camara_movil",
+      "soporte_camara/camara_movil/placa_camara",
+      "soporte_camara/camara_movil/volumen_camara_reservado",
+      "soporte_camara/cuna_sg90",
+      "soporte_camara/labio_bandeja",
+      "soporte_camara/mejilla_derecha",
+      "soporte_camara/mejilla_izquierda",
+      "soporte_camara/pasador_giro",
+      "soporte_camara/pie_bandeja",
+      "soporte_camara/servo_sg90"
+    ]
+  },
+  "pendientes": [
+    {
+      "categoria": "Cámara",
+      "detalle": "FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros."
+    },
+    {
+      "categoria": "Cámara",
+      "detalle": "Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes."
+    },
+    {
+      "categoria": "Conjunto",
+      "detalle": "Verificar en banco que el brazo y la pinza no interfieren con el soporte de cámara al girar la torreta ±90° en todas las poses."
+    },
+    {
+      "categoria": "Conjunto",
+      "detalle": "Comprobar el apriete del acople rápido y el juego radial de 0,2 mm con las piezas impresas."
+    },
+    {
+      "categoria": "Conjunto",
+      "detalle": "Confirmar que los dos tornillos M3 del soporte de cámara no tocan la electrónica de la bandeja."
+    }
+  ],
+  "colisiones": [
+    {
+      "contexto": "HUECO_INFERIOR",
+      "detalle": "chasis contra pórtico",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_INFERIOR",
+      "detalle": "brazo contra pórtico",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_INFERIOR",
+      "detalle": "pinza contra placa en el hueco (centro X=145 mm)",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_INFERIOR",
+      "detalle": "brazo contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_INFERIOR",
+      "detalle": "pinza contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_SUPERIOR",
+      "detalle": "chasis contra pórtico",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_SUPERIOR",
+      "detalle": "brazo contra pórtico",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_SUPERIOR",
+      "detalle": "pinza contra placa en el hueco (centro X=145 mm)",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_SUPERIOR",
+      "detalle": "brazo contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "HUECO_SUPERIOR",
+      "detalle": "pinza contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "rueda izquierda contra pared lateral",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "rueda izquierda contra soporte de motor",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "rueda derecha contra pared lateral",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "rueda derecha contra soporte de motor",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "torreta contra bandeja de electrónica",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "batería/protoboard contra motor izquierdo",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Chasis",
+      "detalle": "batería/protoboard contra motor derecho",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Plegado",
+      "detalle": "brazo plegado contra chasis (montaje informativo)",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Plegado",
+      "detalle": "brazo plegado con pinza contra chasis (montaje informativo)",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "soporte de cámara contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara inclinada contra chasis",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara inclinada contra soporte",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra brazo en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "soporte contra brazo en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pinza en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra brazo en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "soporte contra brazo en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pinza en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra brazo en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "soporte contra brazo en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pinza en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra brazo en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "soporte contra brazo en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pinza en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pórtico en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Cámara",
+      "detalle": "cámara contra pórtico en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "brida del acople dentro del collar",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "brazo contra chasis en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra chasis en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra cámara en RECOGIDA",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "brazo contra chasis en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra chasis en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra cámara en TRANSPORTE",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "brazo contra chasis en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra chasis en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra cámara en HUECO_INFERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "brazo contra chasis en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra chasis en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    },
+    {
+      "contexto": "Conjunto",
+      "detalle": "pinza contra cámara en HUECO_SUPERIOR",
+      "colision": false,
+      "volumen_mm3": 0.0
+    }
+  ],
+  "resultados": [
+    {
+      "categoria": "Parámetros",
+      "nombre": "Holgura en el hueco inferior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "21.5 mm por lado (Ø100 vs Ø57); mínimo exigido 4.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Holgura en el hueco superior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "6.5 mm por lado (Ø70 vs Ø57); mínimo exigido 4.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Alcance hueco_inferior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "329.8 mm de 460 mm (margen 130.2 mm)",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Alcance hueco_superior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "437.4 mm de 460 mm (margen 22.6 mm)",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Altura de recogida",
+      "correcto": true,
+      "critico": true,
+      "detalle": "centro a 27.5 mm frente a radio 28.5 mm (desviación 1.0 mm)",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Chasis dentro de 250 mm",
+      "correcto": true,
+      "critico": true,
+      "detalle": "configuración de guardado: chasis sin brazo; mayor dimensión 244 mm de 250 mm (244 x 206 x 132); el brazo montado se reporta aparte",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Acople rápido del brazo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "brida Ø36 mm, collar Ø44 mm, eje Ø7.6 mm, juego 0.2 mm; el brazo se guarda separado",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Pinza dentro del hueco Ø70",
+      "correcto": true,
+      "critico": true,
+      "detalle": "holgura radial 2.5 mm con radio exterior 32.5 mm; mínimo 2.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Apertura de la pinza",
+      "correcto": true,
+      "critico": true,
+      "detalle": "agarre 59 mm entre pelota 57 mm y apertura completa 75 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Separación entre huecos",
+      "correcto": true,
+      "critico": true,
+      "detalle": "25.0 mm de material entre bordes; mínimo 20.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Margen de placa inferior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "30.0 mm hasta el borde; mínimo 20.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Margen de placa superior",
+      "correcto": true,
+      "critico": true,
+      "detalle": "25.0 mm hasta el borde; mínimo 20.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Margen de par en el codo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "25.0 kg·cm para 6.2 kg·cm estáticos (relación 4.03; mínimo 2.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Parámetros",
+      "nombre": "Margen de par en el hombro",
+      "correcto": true,
+      "critico": true,
+      "detalle": "35.0 kg·cm para 16.6 kg·cm estáticos (relación 2.11; mínimo 2.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Alcance RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "159.8 mm de 460 mm (margen 300.2 mm)",
+      "datos": {
+        "pose": "RECOGIDA",
+        "valida": true,
+        "q1": 49.54,
+        "q2": -139.35,
+        "q3": 64.81,
+        "tool_exacto": -25.0,
+        "distancia": 159.77,
+        "codo": [
+          149.25,
+          0.0,
+          285.0
+        ],
+        "muneca": [
+          150.0,
+          0.0,
+          55.0
+        ],
+        "pelota": [
+          208.91,
+          0.0,
+          27.53
+        ]
+      }
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Límites RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "q1=49.5° en (-15.0, 150.0), q2=-139.3° en (-145.0, 0.0), q3=64.8° en (-90.0, 90.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Orientación de pinza RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "ángulo de herramienta -25.0000° frente a -25.00° (error 0.00e+00°)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Alcance TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "184.4 mm de 460 mm (margen 275.6 mm)",
+      "datos": {
+        "pose": "TRANSPORTE",
+        "valida": true,
+        "q1": 115.77,
+        "q2": -132.74,
+        "q3": 16.97,
+        "tool_exacto": 2.842170943040401e-14,
+        "distancia": 184.39,
+        "codo": [
+          -99.99,
+          -0.0,
+          317.13
+        ],
+        "muneca": [
+          120.0,
+          0.0,
+          250.0
+        ],
+        "pelota": [
+          185.0,
+          0.0,
+          250.0
+        ]
+      }
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Límites TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "q1=115.8° en (-15.0, 150.0), q2=-132.7° en (-145.0, 0.0), q3=17.0° en (-90.0, 90.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Orientación de pinza TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "ángulo de herramienta 0.0000° frente a 0.00° (error 2.84e-14°)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Alcance HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "329.9 mm de 460 mm (margen 130.1 mm)",
+      "datos": {
+        "pose": "HUECO_INFERIOR",
+        "valida": true,
+        "q1": 120.15,
+        "q2": -88.38,
+        "q3": -31.78,
+        "tool_exacto": -1.4210854715202004e-14,
+        "distancia": 329.85,
+        "codo": [
+          -115.53,
+          -0.0,
+          308.88
+        ],
+        "muneca": [
+          80.0,
+          0.0,
+          430.0
+        ],
+        "pelota": [
+          145.0,
+          0.0,
+          430.0
+        ]
+      }
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Límites HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "q1=120.2° en (-15.0, 150.0), q2=-88.4° en (-145.0, 0.0), q3=-31.8° en (-90.0, 90.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Orientación de pinza HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "ángulo de herramienta -0.0000° frente a 0.00° (error 0.00e+00°)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Alcance HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "437.4 mm de 460 mm (margen 22.6 mm)",
+      "datos": {
+        "pose": "HUECO_SUPERIOR",
+        "valida": true,
+        "q1": 97.5,
+        "q2": -36.09,
+        "q3": -61.42,
+        "tool_exacto": 0.0,
+        "distancia": 437.38,
+        "codo": [
+          -30.04,
+          -0.0,
+          338.03
+        ],
+        "muneca": [
+          80.0,
+          0.0,
+          540.0
+        ],
+        "pelota": [
+          145.0,
+          0.0,
+          540.0
+        ]
+      }
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Límites HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "q1=97.5° en (-15.0, 150.0), q2=-36.1° en (-145.0, 0.0), q3=-61.4° en (-90.0, 90.0)",
+      "datos": {}
+    },
+    {
+      "categoria": "Cinemática",
+      "nombre": "Orientación de pinza HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "ángulo de herramienta 0.0000° frente a 0.00° (error 0.00e+00°)",
+      "datos": {}
+    },
+    {
+      "categoria": "Geometría",
+      "nombre": "Pelota sobre el suelo",
+      "correcto": true,
+      "critico": false,
+      "detalle": "centro a 27.5 mm; radio 28.5 mm; penetración 1.0 mm (tolerancia 1.5 mm)",
+      "datos": {
+        "z_centro": 27.53,
+        "penetracion": 0.9699999999999989
+      }
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Apertura de agarre",
+      "correcto": true,
+      "critico": true,
+      "detalle": "59.0 mm para Ø57.0 mm con almohadillas de 1.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Recorrido de apertura",
+      "correcto": true,
+      "critico": true,
+      "detalle": "de 59.0 a 75.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Apertura de liberación",
+      "correcto": true,
+      "critico": true,
+      "detalle": "63.0 mm frente a Ø57.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Despeje radial en el hueco Ø70",
+      "correcto": true,
+      "critico": true,
+      "detalle": "2.5 mm con radio exterior 32.5 mm; mínimo 2.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Radio cóncavo de la mordaza",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1.5 mm de holgura entre radio cóncavo 30.0 mm y pelota Ø57.0 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Agarre estático (estimación)",
+      "correcto": true,
+      "critico": true,
+      "detalle": "rozamiento 0.73 kg frente a peso 0.05 kg (relación 14.7; mínimo 2.0). Estimación, no medición",
+      "datos": {}
+    },
+    {
+      "categoria": "Pinza",
+      "nombre": "Envolvente radial 3D en Ø70",
+      "correcto": true,
+      "critico": true,
+      "detalle": "radio 3D 32.88 mm (32,5 mm de radio y 5.0 mm de media altura); holgura 2.12 mm",
+      "datos": {
+        "radio_3d": 32.882366094914765,
+        "holgura": 2.117633905085235
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_INFERIOR: chasis contra pórtico",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_INFERIOR: brazo contra pórtico",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_INFERIOR: pinza contra placa en el hueco (centro X=145 mm)",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_INFERIOR: brazo contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_INFERIOR: pinza contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_SUPERIOR: chasis contra pórtico",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_SUPERIOR: brazo contra pórtico",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_SUPERIOR: pinza contra placa en el hueco (centro X=145 mm)",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_SUPERIOR: brazo contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "HUECO_SUPERIOR: pinza contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: rueda izquierda contra pared lateral",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: rueda izquierda contra soporte de motor",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: rueda derecha contra pared lateral",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: rueda derecha contra soporte de motor",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: torreta contra bandeja de electrónica",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: batería/protoboard contra motor izquierdo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Chasis: batería/protoboard contra motor derecho",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Acople rápido",
+      "nombre": "Interfaz de desmontaje del brazo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "brida Ø36 mm dentro de collar Ø44 mm; eje Ø7.6 mm; pasador Ø3.2 mm; juego radial 0.2 mm",
+      "datos": {
+        "brida_radio": 18.0,
+        "brida_radio_exterior": 22.0,
+        "brida_espesor": 6.0,
+        "eje_diametro": 7.6,
+        "pasador_diametro": 3.2,
+        "juego": 0.2
+      }
+    },
+    {
+      "categoria": "Acople rápido",
+      "nombre": "Pared del collar",
+      "correcto": true,
+      "critico": true,
+      "detalle": "4.0 mm de pared; mínimo 4.0 mm (radio del alojamiento)",
+      "datos": {}
+    },
+    {
+      "categoria": "Acople rápido",
+      "nombre": "Holgura del eje en el alojamiento",
+      "correcto": true,
+      "critico": true,
+      "detalle": "0.20 mm radiales; juego exigido 0.2 mm",
+      "datos": {}
+    },
+    {
+      "categoria": "Plegado",
+      "nombre": "Chasis guardado (configuración aprobada)",
+      "correcto": true,
+      "critico": true,
+      "detalle": "244.0 x 206.0 x 132.0 mm; mayor 244.0 mm de 250 mm. Configuración: chasis con brazo desmontado por acople rápido",
+      "datos": {
+        "dimensiones": [
+          244.0,
+          206.0,
+          132.0
+        ],
+        "mayor": 244.0,
+        "limite": 250.0,
+        "cumple": true,
+        "deficit": 0.0,
+        "guardado": true
+      }
+    },
+    {
+      "categoria": "Plegado",
+      "nombre": "Brazo montado (informativo, no es guardado)",
+      "correcto": true,
+      "critico": false,
+      "detalle": "258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. No es la configuración de guardado: el brazo se desmonta y se guarda como módulo separado",
+      "datos": {
+        "dimensiones": [
+          258.2,
+          258.5,
+          257.3
+        ],
+        "mayor": 258.5,
+        "limite": 250.0,
+        "cumple": false,
+        "deficit": 8.5,
+        "guardado": false
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Plegado: brazo plegado contra chasis (montaje informativo)",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Plegado",
+      "nombre": "Brazo montado con pinza (informativo, no es guardado)",
+      "correcto": true,
+      "critico": false,
+      "detalle": "258.2 x 258.5 x 257.3 mm; mayor 258.5 mm. La pinza queda dentro de la envolvente del brazo",
+      "datos": {
+        "dimensiones": [
+          258.2,
+          258.5,
+          257.3
+        ],
+        "mayor": 258.5,
+        "limite": 250.0,
+        "cumple": false,
+        "deficit": 8.5,
+        "guardado": false
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Plegado: brazo plegado con pinza contra chasis (montaje informativo)",
+      "correcto": true,
+      "critico": false,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Acople rápido",
+      "nombre": "Módulo de brazo desmontado",
+      "correcto": true,
+      "critico": false,
+      "detalle": "208.2 x 216.4 x 165.3 mm; se guarda separado del chasis, sin límite de cubo",
+      "datos": {
+        "dimensiones": [
+          208.2,
+          216.4,
+          165.3
+        ],
+        "mayor": 216.4
+      }
+    },
+    {
+      "categoria": "Cámara",
+      "nombre": "Soporte dentro del chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "X 70.0..104.6 dentro de -110.0..134.0; Y -34.7..17.9 dentro de -103.0..103.0",
+      "datos": {
+        "x": [
+          70.0,
+          104.6
+        ],
+        "y": [
+          -34.7,
+          17.9
+        ]
+      }
+    },
+    {
+      "categoria": "Cámara",
+      "nombre": "Altura del soporte",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cota superior 103.1 mm; altura del chasis 132.0 mm",
+      "datos": {
+        "z_max": 103.1
+      }
+    },
+    {
+      "categoria": "Cámara",
+      "nombre": "Sin aumento de la envolvente del chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cámara 70.0..104.6 x 63.2..103.1 mm; chasis -110.0..134.0 x 0..132.0 mm",
+      "datos": {
+        "z_chasis": 132.0,
+        "z_camara": 103.1
+      }
+    },
+    {
+      "categoria": "Cámara",
+      "nombre": "Envolvente del soporte",
+      "correcto": true,
+      "critico": true,
+      "detalle": "34.6 x 52.6 x 39.9 mm; mayor 52.6 mm de 250 mm",
+      "datos": {
+        "dimensiones": [
+          34.6,
+          52.6,
+          39.9
+        ]
+      }
+    },
+    {
+      "categoria": "Cámara",
+      "nombre": "Alineación nominal con la pelota",
+      "correcto": true,
+      "critico": true,
+      "detalle": "26.64° hacia abajo desde el pivote; objetivo: centro de la pelota en RECOGIDA. Estimación de diseño, no calibración",
+      "datos": {
+        "angulo_deg": 26.64
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: soporte de cámara contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara inclinada contra chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara inclinada contra soporte",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra brazo en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: soporte contra brazo en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pinza en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra brazo en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: soporte contra brazo en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pinza en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra brazo en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: soporte contra brazo en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pinza en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra brazo en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: soporte contra brazo en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pinza en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pórtico en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Cámara: cámara contra pórtico en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Conjunto",
+      "nombre": "Sólido del ensamblaje completo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "313.6 x 206.0 x 335.0 mm; volumen 1238145 mm³",
+      "datos": {
+        "dimensiones": [
+          313.6,
+          206.0,
+          335.0
+        ],
+        "volumen_mm3": 1238144.6
+      }
+    },
+    {
+      "categoria": "Conjunto",
+      "nombre": "Subconjunto chasis",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente en el ensamblaje",
+      "datos": {}
+    },
+    {
+      "categoria": "Conjunto",
+      "nombre": "Subconjunto brazo",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente en el ensamblaje",
+      "datos": {}
+    },
+    {
+      "categoria": "Conjunto",
+      "nombre": "Subconjunto pinza",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente en el ensamblaje",
+      "datos": {}
+    },
+    {
+      "categoria": "Conjunto",
+      "nombre": "Subconjunto soporte_camara",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente en el ensamblaje",
+      "datos": {}
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: brida del acople dentro del collar",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: brazo contra chasis en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra chasis en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra cámara en RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: brazo contra chasis en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra chasis en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra cámara en TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: brazo contra chasis en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra chasis en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra cámara en HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: brazo contra chasis en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra chasis en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    },
+    {
+      "categoria": "Colisiones",
+      "nombre": "Conjunto: pinza contra cámara en HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "sin interferencia",
+      "datos": {
+        "volumen_mm3": 0.0
+      }
+    }
+  ]
+}

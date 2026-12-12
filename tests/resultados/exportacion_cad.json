@@ -1,0 +1,782 @@
+{
+  "fecha": "2026-12-12T10:33:51",
+  "resumen": {
+    "piezas_impresas": 12,
+    "piezas_carton": 7,
+    "archivos": 37,
+    "comprobaciones": 37,
+    "fallos_criticos": 0,
+    "pdf_laminas": 10,
+    "pendientes": 10,
+    "listo": true
+  },
+  "archivos": [
+    {
+      "clave": "soporte_motor_izquierdo",
+      "nombre": "Soporte de motor izquierdo",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\soporte_motor_izquierdo.stl",
+      "bytes": 14084,
+      "dimensiones_mm": [
+        74.0,
+        50.0,
+        23.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Cuna del motor TT 48:1. Verificar con el motor real."
+    },
+    {
+      "clave": "soporte_motor_izquierdo",
+      "nombre": "Soporte de motor izquierdo",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\soporte_motor_izquierdo.step",
+      "bytes": 33683,
+      "dimensiones_mm": [
+        74.0,
+        50.0,
+        23.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Cuna del motor TT 48:1. Verificar con el motor real."
+    },
+    {
+      "clave": "soporte_motor_derecho",
+      "nombre": "Soporte de motor derecho",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\soporte_motor_derecho.stl",
+      "bytes": 20384,
+      "dimensiones_mm": [
+        74.0,
+        50.0,
+        23.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Cuna del motor TT 48:1. Verificar con el motor real."
+    },
+    {
+      "clave": "soporte_motor_derecho",
+      "nombre": "Soporte de motor derecho",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\soporte_motor_derecho.step",
+      "bytes": 36126,
+      "dimensiones_mm": [
+        74.0,
+        50.0,
+        23.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Cuna del motor TT 48:1. Verificar con el motor real."
+    },
+    {
+      "clave": "torre_hombro",
+      "nombre": "Torreta del hombro",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\torre_hombro.stl",
+      "bytes": 37684,
+      "dimensiones_mm": [
+        56.03,
+        56.05,
+        27.06
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Lleva el eje del hombro a 110 mm. Aloja el giro de torreta."
+    },
+    {
+      "clave": "torre_hombro",
+      "nombre": "Torreta del hombro",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\torre_hombro.step",
+      "bytes": 13632,
+      "dimensiones_mm": [
+        56.03,
+        56.05,
+        27.06
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Lleva el eje del hombro a 110 mm. Aloja el giro de torreta."
+    },
+    {
+      "clave": "yugo_hombro",
+      "nombre": "Horquilla y collar del hombro",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\yugo_hombro.stl",
+      "bytes": 74184,
+      "dimensiones_mm": [
+        44.12,
+        58.07,
+        44.12
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Incluye el collar del acople rápido. Apriete pendiente."
+    },
+    {
+      "clave": "yugo_hombro",
+      "nombre": "Horquilla y collar del hombro",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\yugo_hombro.step",
+      "bytes": 115740,
+      "dimensiones_mm": [
+        44.12,
+        58.07,
+        44.12
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Incluye el collar del acople rápido. Apriete pendiente."
+    },
+    {
+      "clave": "horquilla_rueda_loca",
+      "nombre": "Horquilla de rueda loca",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\horquilla_rueda_loca.stl",
+      "bytes": 4684,
+      "dimensiones_mm": [
+        22.0,
+        18.0,
+        15.5
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Rueda loca comercial de 24 mm, no incluida en el STL."
+    },
+    {
+      "clave": "horquilla_rueda_loca",
+      "nombre": "Horquilla de rueda loca",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\horquilla_rueda_loca.step",
+      "bytes": 87697,
+      "dimensiones_mm": [
+        22.0,
+        18.0,
+        15.5
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Rueda loca comercial de 24 mm, no incluida en el STL."
+    },
+    {
+      "clave": "soporte_camara",
+      "nombre": "Soporte fijo de cámara",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\soporte_camara.stl",
+      "bytes": 82084,
+      "dimensiones_mm": [
+        32.4,
+        52.35,
+        29.64
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Base, labio, pie, mejillas y cuna del SG90. El servo no se imprime."
+    },
+    {
+      "clave": "soporte_camara",
+      "nombre": "Soporte fijo de cámara",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\soporte_camara.step",
+      "bytes": 138770,
+      "dimensiones_mm": [
+        32.4,
+        52.35,
+        29.64
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Base, labio, pie, mejillas y cuna del SG90. El servo no se imprime."
+    },
+    {
+      "clave": "eslabon_hombro_codo",
+      "nombre": "Eslabón hombro-codo",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\eslabon_hombro_codo.stl",
+      "bytes": 70384,
+      "dimensiones_mm": [
+        252.03,
+        12.03,
+        22.03
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Longitud 230 mm entre centros. Zona de agarre del servo en el codo."
+    },
+    {
+      "clave": "eslabon_hombro_codo",
+      "nombre": "Eslabón hombro-codo",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\eslabon_hombro_codo.step",
+      "bytes": 37808,
+      "dimensiones_mm": [
+        252.03,
+        12.03,
+        22.03
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Longitud 230 mm entre centros. Zona de agarre del servo en el codo."
+    },
+    {
+      "clave": "eslabon_codo_muneca",
+      "nombre": "Eslabón codo-muñeca",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\eslabon_codo_muneca.stl",
+      "bytes": 70384,
+      "dimensiones_mm": [
+        248.02,
+        10.02,
+        18.02
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Longitud 230 mm entre centros."
+    },
+    {
+      "clave": "eslabon_codo_muneca",
+      "nombre": "Eslabón codo-muñeca",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\eslabon_codo_muneca.step",
+      "bytes": 37750,
+      "dimensiones_mm": [
+        248.02,
+        10.02,
+        18.02
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Longitud 230 mm entre centros."
+    },
+    {
+      "clave": "palma_pinza",
+      "nombre": "Palma de la pinza",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\palma_pinza.stl",
+      "bytes": 684,
+      "dimensiones_mm": [
+        35.0,
+        40.0,
+        20.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Une la muñeca con las mordazas. Aloja el MG90S."
+    },
+    {
+      "clave": "palma_pinza",
+      "nombre": "Palma de la pinza",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\palma_pinza.step",
+      "bytes": 15470,
+      "dimensiones_mm": [
+        35.0,
+        40.0,
+        20.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Une la muñeca con las mordazas. Aloja el MG90S."
+    },
+    {
+      "clave": "mordazas_pinza",
+      "nombre": "Mordazas de la pinza",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\mordazas_pinza.stl",
+      "bytes": 15684,
+      "dimensiones_mm": [
+        46.18,
+        65.02,
+        10.08
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Radio cóncavo para pelota Ø57 mm. Apertura nominal 59 mm."
+    },
+    {
+      "clave": "mordazas_pinza",
+      "nombre": "Mordazas de la pinza",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\mordazas_pinza.step",
+      "bytes": 17335,
+      "dimensiones_mm": [
+        46.18,
+        65.02,
+        10.08
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Radio cóncavo para pelota Ø57 mm. Apertura nominal 59 mm."
+    },
+    {
+      "clave": "placa_camara",
+      "nombre": "Placa móvil de cámara",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\placa_camara.stl",
+      "bytes": 684,
+      "dimensiones_mm": [
+        2.4,
+        30.0,
+        30.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Exportada sin inclinación para imprimir plana. Se articula en el pivote."
+    },
+    {
+      "clave": "placa_camara",
+      "nombre": "Placa móvil de cámara",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\placa_camara.step",
+      "bytes": 15793,
+      "dimensiones_mm": [
+        2.4,
+        30.0,
+        30.0
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Exportada sin inclinación para imprimir plana. Se articula en el pivote."
+    },
+    {
+      "clave": "acople_hombro",
+      "nombre": "Brida y eje del acople rápido",
+      "proceso": "impresion",
+      "formato": "STL",
+      "ruta": "cad\\export\\piezas_3d\\acople_hombro.stl",
+      "bytes": 43984,
+      "dimensiones_mm": [
+        36.02,
+        22.03,
+        36.03
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Interfaz desmontable del brazo. Juego radial 0,2 mm pendiente de probar."
+    },
+    {
+      "clave": "acople_hombro",
+      "nombre": "Brida y eje del acople rápido",
+      "proceso": "impresion",
+      "formato": "STEP",
+      "ruta": "cad\\export\\piezas_3d\\acople_hombro.step",
+      "bytes": 15888,
+      "dimensiones_mm": [
+        36.02,
+        22.03,
+        36.03
+      ],
+      "material": "PLA/PETG (a confirmar por el fabricante)",
+      "notas": "Interfaz desmontable del brazo. Juego radial 0,2 mm pendiente de probar."
+    },
+    {
+      "clave": "placa_base",
+      "nombre": "Placa base",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\placa_base.dxf",
+      "bytes": 44894,
+      "dimensiones_mm": [
+        220.0,
+        148.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Ranuras de encastre y paso de paredes."
+    },
+    {
+      "clave": "placa_superior",
+      "nombre": "Placa superior",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\placa_superior.dxf",
+      "bytes": 47298,
+      "dimensiones_mm": [
+        220.0,
+        148.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Hueco de torreta y paso de cables."
+    },
+    {
+      "clave": "pared_lateral_izquierda",
+      "nombre": "Pared lateral izquierda",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\pared_lateral_izquierda.dxf",
+      "bytes": 44266,
+      "dimensiones_mm": [
+        220.0,
+        51.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Ventana para la envolvente del motor TT."
+    },
+    {
+      "clave": "pared_lateral_derecha",
+      "nombre": "Pared lateral derecha",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\pared_lateral_derecha.dxf",
+      "bytes": 44262,
+      "dimensiones_mm": [
+        220.0,
+        51.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Ventana para la envolvente del motor TT."
+    },
+    {
+      "clave": "pared_delantera",
+      "nombre": "Pared delantera",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\pared_delantera.dxf",
+      "bytes": 43995,
+      "dimensiones_mm": [
+        148.0,
+        51.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Encastres inferiores y superiores."
+    },
+    {
+      "clave": "pared_trasera",
+      "nombre": "Pared trasera",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\pared_trasera.dxf",
+      "bytes": 43991,
+      "dimensiones_mm": [
+        148.0,
+        51.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Encastres inferiores y superiores."
+    },
+    {
+      "clave": "bandeja_placa",
+      "nombre": "Bandeja de electrónica (solo placa)",
+      "proceso": "carton",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\bandeja_placa.dxf",
+      "bytes": 47204,
+      "dimensiones_mm": [
+        200.0,
+        120.0,
+        3.0
+      ],
+      "material": "Trupan 3,0 mm",
+      "notas": "Sin las envolventes de componentes del modelo de colisiones."
+    },
+    {
+      "clave": "robot_completo",
+      "nombre": "robot_completo.step",
+      "proceso": "conjunto",
+      "formato": "STEP",
+      "ruta": "cad\\export\\conjunto\\robot_completo.step",
+      "bytes": 2121718,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    },
+    {
+      "clave": "robot_completo",
+      "nombre": "robot_completo.stl",
+      "proceso": "conjunto",
+      "formato": "STL",
+      "ruta": "cad\\export\\conjunto\\robot_completo.stl",
+      "bytes": 540884,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    },
+    {
+      "clave": "chasis_carton",
+      "nombre": "chasis_carton.step",
+      "proceso": "conjunto",
+      "formato": "STEP",
+      "ruta": "cad\\export\\conjunto\\chasis_carton.step",
+      "bytes": 1691137,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    },
+    {
+      "clave": "brazo_modulo",
+      "nombre": "brazo_modulo.step",
+      "proceso": "conjunto",
+      "formato": "STEP",
+      "ruta": "cad\\export\\conjunto\\brazo_modulo.step",
+      "bytes": 189281,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    },
+    {
+      "clave": "carton_trupan_3mm_conjunto",
+      "nombre": "carton_trupan_3mm_conjunto.dxf",
+      "proceso": "conjunto",
+      "formato": "DXF",
+      "ruta": "cad\\export\\carton_3mm\\carton_trupan_3mm_conjunto.dxf",
+      "bytes": 59416,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    },
+    {
+      "clave": "robot_planos_1a1",
+      "nombre": "robot_planos_1a1.pdf",
+      "proceso": "conjunto",
+      "formato": "PDF",
+      "ruta": "cad\\export\\planos\\robot_planos_1a1.pdf",
+      "bytes": 81764,
+      "dimensiones_mm": [],
+      "material": "",
+      "notas": "Archivo de referencia del ensamblaje"
+    }
+  ],
+  "comprobaciones": [
+    {
+      "nombre": "Pieza soporte_motor_izquierdo.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 280 triangulos, 14084 bytes"
+    },
+    {
+      "nombre": "Pieza soporte_motor_izquierdo.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 33683 bytes"
+    },
+    {
+      "nombre": "Pieza soporte_motor_derecho.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 406 triangulos, 20384 bytes"
+    },
+    {
+      "nombre": "Pieza soporte_motor_derecho.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 36126 bytes"
+    },
+    {
+      "nombre": "Pieza torre_hombro.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 752 triangulos, 37684 bytes"
+    },
+    {
+      "nombre": "Pieza torre_hombro.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 13632 bytes"
+    },
+    {
+      "nombre": "Pieza yugo_hombro.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 1482 triangulos, 74184 bytes"
+    },
+    {
+      "nombre": "Pieza yugo_hombro.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 115740 bytes"
+    },
+    {
+      "nombre": "Pieza horquilla_rueda_loca.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 92 triangulos, 4684 bytes"
+    },
+    {
+      "nombre": "Pieza horquilla_rueda_loca.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 87697 bytes"
+    },
+    {
+      "nombre": "Pieza soporte_camara.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 1640 triangulos, 82084 bytes"
+    },
+    {
+      "nombre": "Pieza soporte_camara.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 138770 bytes"
+    },
+    {
+      "nombre": "Pieza eslabon_hombro_codo.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 1406 triangulos, 70384 bytes"
+    },
+    {
+      "nombre": "Pieza eslabon_hombro_codo.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 37808 bytes"
+    },
+    {
+      "nombre": "Pieza eslabon_codo_muneca.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 1406 triangulos, 70384 bytes"
+    },
+    {
+      "nombre": "Pieza eslabon_codo_muneca.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 37750 bytes"
+    },
+    {
+      "nombre": "Pieza palma_pinza.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 12 triangulos, 684 bytes"
+    },
+    {
+      "nombre": "Pieza palma_pinza.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 15470 bytes"
+    },
+    {
+      "nombre": "Pieza mordazas_pinza.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 312 triangulos, 15684 bytes"
+    },
+    {
+      "nombre": "Pieza mordazas_pinza.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 17335 bytes"
+    },
+    {
+      "nombre": "Pieza placa_camara.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 12 triangulos, 684 bytes"
+    },
+    {
+      "nombre": "Pieza placa_camara.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 15793 bytes"
+    },
+    {
+      "nombre": "Pieza acople_hombro.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 878 triangulos, 43984 bytes"
+    },
+    {
+      "nombre": "Pieza acople_hombro.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 15888 bytes"
+    },
+    {
+      "nombre": "Placa placa_base.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "2 entidades, 44894 bytes"
+    },
+    {
+      "nombre": "Placa placa_superior.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "3 entidades, 47298 bytes"
+    },
+    {
+      "nombre": "Placa pared_lateral_izquierda.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "3 entidades, 44266 bytes"
+    },
+    {
+      "nombre": "Placa pared_lateral_derecha.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "3 entidades, 44262 bytes"
+    },
+    {
+      "nombre": "Placa pared_delantera.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "2 entidades, 43995 bytes"
+    },
+    {
+      "nombre": "Placa pared_trasera.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "2 entidades, 43991 bytes"
+    },
+    {
+      "nombre": "Placa bandeja_placa.dxf",
+      "correcto": true,
+      "critico": true,
+      "detalle": "7 entidades, 47204 bytes"
+    },
+    {
+      "nombre": "Lamina DXF conjunta",
+      "correcto": true,
+      "critico": true,
+      "detalle": "24 entidades, 59416 bytes"
+    },
+    {
+      "nombre": "Conjunto robot_completo.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 2121718 bytes"
+    },
+    {
+      "nombre": "Conjunto robot_completo.stl",
+      "correcto": true,
+      "critico": true,
+      "detalle": "STL binario, 10816 triangulos, 540884 bytes"
+    },
+    {
+      "nombre": "Conjunto chasis_carton.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 1691137 bytes"
+    },
+    {
+      "nombre": "Conjunto brazo_modulo.step",
+      "correcto": true,
+      "critico": true,
+      "detalle": "cabecera STEP valida; 189281 bytes"
+    },
+    {
+      "nombre": "PDF tecnico 1:1",
+      "correcto": true,
+      "critico": true,
+      "detalle": "10 laminas detectadas de 10; 81764 bytes"
+    }
+  ],
+  "pendientes": [
+    "FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión.",
+    "Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real.",
+    "Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real.",
+    "Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen.",
+    "Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware.",
+    "Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros.",
+    "Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes.",
+    "Verificar en banco que el brazo y la pinza no interfieren con el soporte de cámara al girar la torreta ±90° en todas las poses.",
+    "Comprobar el apriete del acople rápido y el juego radial de 0,2 mm con las piezas impresas.",
+    "Confirmar que los dos tornillos M3 del soporte de cámara no tocan la electrónica de la bandeja."
+  ]
+}

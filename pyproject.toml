@@ -1,0 +1,25 @@
+[project]
+name = "robot-esp32s3"
+version = "0.1.0"
+description = "Robot recogepelotas diferencial con ESP32-S3, cámara OV3660 y brazo de dos eslabones"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "cadquery>=2.5",
+    "pyvista>=0.44",
+    "reportlab>=4.2",
+    "numpy>=1.26",
+    "ezdxf>=1.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

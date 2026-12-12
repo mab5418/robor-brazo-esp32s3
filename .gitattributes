@@ -1,0 +1,22 @@
+# Normalización de texto para el repositorio
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+
+# Formatos de fabricación y binarios: nunca convertir fin de línea
+*.stl binary
+*.step -text
+*.dxf -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.3mf binary

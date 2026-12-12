@@ -1,0 +1,88 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# -------------------------
+# CAD e ingeniería
+# -------------------------
+# Archivos intermedios de CadQuery / FreeCAD
+cad/build/
+*.brep
+*.FCStd1
+*.FCBak
+*.3mf
+# Capturas temporales de validación
+cad/preview/
+tests/resultados/*.tmp
+# Las exportaciones finales SÍ se versionan:
+#   cad/export/**/*.stl
+#   cad/export/**/*.step
+#   cad/export/**/*.dxf
+#   cad/export/**/*.pdf
+!cad/export/.gitkeep
+
+# -------------------------
+# Arduino / ESP32
+# -------------------------
+.pio/
+.pioenvs/
+.piolibdeps/
+firmware/*/build/
+*.elf
+*.bin
+*.map
+!firmware/**/data/*.bin
+
+# -------------------------
+# Node (herramientas web opcionales)
+# -------------------------
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# -------------------------
+# Entornos y editores
+# -------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+.clangd/
+compile_commands.json
+
+# -------------------------
+# Sistema operativo
+# -------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# -------------------------
+# Secretos y locales
+# -------------------------
+.env
+.env.*
+!.env.example
+secrets.h
