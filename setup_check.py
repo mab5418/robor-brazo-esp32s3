@@ -6,7 +6,7 @@ Comprueba, sin dependencias externas:
 
 * Intérprete de Python (≥ 3.10) y entorno virtual ``.venv``.
 * Comandos del sistema: ``uv``, ``git`` y ``arduino-cli``.
-* Paquetes de Python: cadquery, pyvista, reportlab, numpy y ezdxf.
+* Paquetes de Python: cadquery, pyvista, reportlab, numpy, ezdxf y Pillow.
 * Core de Arduino ``esp32:esp32`` en la versión fijada por el proyecto.
 * Archivos base del repositorio y carpeta de exportaciones CAD.
 
@@ -51,6 +51,7 @@ MODULOS = (
     ("reportlab", "Generación del PDF técnico"),
     ("numpy", "Cálculos de cinemática y validación"),
     ("ezdxf", "Plantillas 1:1 en formato DXF"),
+    ("PIL", "Composición de la secuencia GIF (Pillow)"),
 )
 
 COMANDOS = (
@@ -76,11 +77,16 @@ ARCHIVOS = (
     "cad/planos.py",
     "cad/exportar.py",
     "cad/validar.py",
+    "cad/simulacion.py",
+    "docs/montaje.md",
+    "docs/conexiones.md",
+    "docs/planos_y_simulacion.md",
+    "docs/pruebas.md",
 )
 
 SONDEO = """
 import importlib, json
-nombres = ["cadquery", "pyvista", "reportlab", "numpy", "ezdxf"]
+nombres = ["cadquery", "pyvista", "reportlab", "numpy", "ezdxf", "PIL"]
 resultado = {}
 for nombre in nombres:
     try:
@@ -406,7 +412,7 @@ def aplicar_correcciones() -> bool:
         print("[FALLA] Falta pyproject.toml; no hay dependencias que instalar.")
         return False
 
-    print("[ .. ] uv sync (crea .venv e instala cadquery, pyvista, reportlab, numpy, ezdxf)")
+    print("[ .. ] uv sync (crea .venv e instala cadquery, pyvista, reportlab, numpy, ezdxf, pillow)")
     codigo, salida = ejecutar(["uv", "sync"], timeout=1800)
     if codigo != 0:
         print("[FALLA] uv sync no terminó correctamente:")

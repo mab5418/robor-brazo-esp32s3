@@ -1,15 +1,15 @@
-﻿{
+{
   "listo": true,
   "resumen": {
-    "total": 28,
-    "criticos": 27,
+    "total": 34,
+    "criticos": 33,
     "fallos": 0,
     "avisos": 0
   },
   "revisiones": [
     {
       "categoria": "Python",
-      "nombre": "Int├®rprete en ejecuci├│n",
+      "nombre": "Intérprete en ejecución",
       "correcto": true,
       "critico": true,
       "detalle": "3.14.8 en C:\\robot-esp32s3\\.venv\\Scripts\\python.exe",
@@ -52,7 +52,7 @@
       "nombre": "cadquery",
       "correcto": true,
       "critico": true,
-      "detalle": "Modelado CAD param├®trico (STL/STEP/DXF): versi├│n 2.8.0",
+      "detalle": "Modelado CAD paramétrico (STL/STEP/DXF): versión 2.8.0",
       "remedio": ""
     },
     {
@@ -60,7 +60,7 @@
       "nombre": "pyvista",
       "correcto": true,
       "critico": true,
-      "detalle": "Visor 3D y capturas del ensamblaje: versi├│n 0.49.3",
+      "detalle": "Visor 3D y capturas del ensamblaje: versión 0.49.3",
       "remedio": ""
     },
     {
@@ -68,7 +68,7 @@
       "nombre": "reportlab",
       "correcto": true,
       "critico": true,
-      "detalle": "Generaci├│n del PDF t├®cnico: versi├│n 5.1.3",
+      "detalle": "Generación del PDF técnico: versión 5.1.3",
       "remedio": ""
     },
     {
@@ -76,7 +76,7 @@
       "nombre": "numpy",
       "correcto": true,
       "critico": true,
-      "detalle": "C├ílculos de cinem├ítica y validaci├│n: versi├│n 2.5.5",
+      "detalle": "Cálculos de cinemática y validación: versión 2.5.5",
       "remedio": ""
     },
     {
@@ -84,7 +84,15 @@
       "nombre": "ezdxf",
       "correcto": true,
       "critico": true,
-      "detalle": "Plantillas 1:1 en formato DXF: versi├│n 1.4.5",
+      "detalle": "Plantillas 1:1 en formato DXF: versión 1.4.5",
+      "remedio": ""
+    },
+    {
+      "categoria": "Paquetes",
+      "nombre": "PIL",
+      "correcto": true,
+      "critico": true,
+      "detalle": "Composición de la secuencia GIF (Pillow): versión 13.0.0",
       "remedio": ""
     },
     {
@@ -92,7 +100,7 @@
       "nombre": "Core esp32:esp32",
       "correcto": true,
       "critico": true,
-      "detalle": "instalada 3.3.13 (disponible 4.0.0, no actualizar sin autorizaci├│n)",
+      "detalle": "instalada 3.3.13 (disponible 4.0.0, no actualizar sin autorización)",
       "remedio": ""
     },
     {
@@ -225,10 +233,50 @@
     },
     {
       "categoria": "Repositorio",
+      "nombre": "cad/simulacion.py",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente",
+      "remedio": ""
+    },
+    {
+      "categoria": "Repositorio",
+      "nombre": "docs/montaje.md",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente",
+      "remedio": ""
+    },
+    {
+      "categoria": "Repositorio",
+      "nombre": "docs/conexiones.md",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente",
+      "remedio": ""
+    },
+    {
+      "categoria": "Repositorio",
+      "nombre": "docs/planos_y_simulacion.md",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente",
+      "remedio": ""
+    },
+    {
+      "categoria": "Repositorio",
+      "nombre": "docs/pruebas.md",
+      "correcto": true,
+      "critico": true,
+      "detalle": "presente",
+      "remedio": ""
+    },
+    {
+      "categoria": "Repositorio",
       "nombre": "cad/export/",
       "correcto": true,
       "critico": true,
-      "detalle": "37 archivo(s); STL 13, STEP 15, DXF 8, PDF 1",
+      "detalle": "46 archivo(s); STL 13, STEP 15, DXF 8, PDF 1",
       "remedio": ""
     }
   ]

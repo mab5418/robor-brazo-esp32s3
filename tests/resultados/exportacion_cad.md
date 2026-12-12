@@ -1,6 +1,6 @@
 # Exportación CAD — Etapa 3
 
-Fecha: 2026-12-12T10:33:51
+Fecha: 2026-12-12T11:17:06
 
 ## Resumen
 

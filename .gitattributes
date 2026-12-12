@@ -9,6 +9,7 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 *.txt text eol=lf
+*.html text eol=lf
 
 # Formatos de fabricación y binarios: nunca convertir fin de línea
 *.stl binary
@@ -16,6 +17,7 @@
 *.dxf -text
 *.pdf binary
 *.png binary
+*.gif binary
 *.jpg binary
 *.jpeg binary
 *.zip binary

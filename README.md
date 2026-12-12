@@ -22,7 +22,7 @@ firmware/   Sketches de Arduino para la ESP32-S3
 web/        Páginas HTML/CSS/JS que se incrustan en el firmware
 tools/      Utilidades (incrustación de la web, calibración)
 tests/      Pruebas y registros de resultados
-docs/       Documentación técnica, de defensa e informe
+docs/       Guías de montaje, conexiones, pruebas y documentación técnica
 ```
 
 ## Puesta en marcha
@@ -52,6 +52,7 @@ uv run python cad/brazo.py
 uv run python cad/pinza.py
 uv run python cad/camara.py
 uv run python cad/conjunto.py
+uv run python cad/simulacion.py
 ```
 
 La validación cinemática, de colisiones y de plegado se ejecuta con:
@@ -104,7 +105,32 @@ solo si todos los archivos existen y superan las comprobaciones de formato.
 > el detalle mecánico debe completarse antes de imprimir. Antes de fabricar,
 > revisar los pendientes físicos de la lámina 10 y del reporte de validación.
 
-Compilación del firmware (PowerShell):
+## Simulación 3D y guías de montaje
+
+La simulación del ensamblaje y de las poses se genera con:
+
+```powershell
+uv run python cad/simulacion.py
+uv run python cad/simulacion.py --sin-gif   # sin animación
+```
+
+Genera `cad/export/simulacion/` con las cuatro poses, la configuración de
+guardado, una secuencia GIF, una comparativa y una galería `index.html` con
+enlaces a los STL, DXF, STEP y al PDF. La evidencia queda en
+`tests/resultados/simulacion_cad.md` y `.json`.
+
+![Secuencia de poses modeladas](cad/export/simulacion/secuencia_movimiento.gif)
+
+> La animación interpola `q1/q2/q3` entre las poses aprobadas. No es una
+> trayectoria validada: no comprueba colisiones ni dinámica y mantiene la
+> torreta en `phi = 0` porque las poses no definen guiñada.
+
+- [Planos y simulación 3D](docs/planos_y_simulacion.md)
+- [Guía de montaje paso a paso](docs/montaje.md)
+- [Mapa de conexiones y alimentación](docs/conexiones.md)
+- [Registro de pruebas físicas](docs/pruebas.md)
+
+## Compilación del firmware
 
 ```powershell
 arduino-cli compile --fqbn "esp32:esp32@3.3.13:esp32s3:PSRAM=opi,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,CPUFreq=240,FlashMode=qio,FlashFreq=80,USBMode=hwcdc,CDCOnBoot=cdc,DebugLevel=none" firmware/RobotPelotas

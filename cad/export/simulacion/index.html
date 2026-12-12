@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulación 3D — Robot recogepelotas ESP32-S3</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            margin: 0 auto; max-width: 1200px; padding: 24px; color: #202020;
+            background: #fafafa; line-height: 1.5; }
+    h1, h2 { color: #17324d; }
+    .aviso { border-left: 6px solid #b00020; background: #fff3f4;
+              padding: 12px 16px; margin: 18px 0; }
+    .aviso strong { color: #b00020; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 24px;
+             background: white; }
+    th, td { border: 1px solid #d0d7de; padding: 7px 9px; text-align: left;
+              vertical-align: top; }
+    th { background: #eef3f8; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+             gap: 18px; }
+    figure { margin: 0; background: white; border: 1px solid #d0d7de;
+              padding: 10px; }
+    figure img { width: 100%; height: auto; display: block; }
+    figcaption { font-size: 0.92rem; padding-top: 8px; }
+    .grande img { width: 100%; height: auto; }
+    code { background: #eef1f4; padding: 2px 5px; border-radius: 4px; }
+    footer { margin-top: 32px; border-top: 1px solid #d0d7de; padding-top: 14px;
+              font-size: 0.9rem; color: #57606a; }
+  </style>
+</head>
+<body>
+  <h1>Simulación 3D — Robot recogepelotas ESP32-S3</h1>
+  <p>Galería generada por <code>cad/simulacion.py</code> a partir de
+     <code>cad/params.py</code> y de los módulos CAD ya validados.</p>
+
+  <div class="aviso">
+    <strong>Geometría de referencia, no validada con hardware.</strong>
+    Las imágenes y la animación no sustituyen las pruebas físicas. La
+    interpolación entre poses es una visualización articular: no comprueba
+    colisiones, dinámica ni par de los servos. La torreta se mantiene en
+    <code>phi = 0</code> porque las poses aprobadas no definen guiñada.
+    Los 10 pendientes de verificación física siguen abiertos.
+  </div>
+
+  <h2>Secuencia de movimiento</h2>
+  <div class="grande">
+    <img src="secuencia_movimiento.gif" alt="Secuencia de poses modeladas">
+  </div>
+
+  <h2>Poses modeladas</h2>
+  <table>
+    <thead><tr><th>Pose</th><th>q1 (°)</th><th>q2 (°)</th><th>q3 (°)</th>
+      <th>Distancia hombro-muñeca (mm)</th><th>Centro de pelota (x, y, z) mm</th></tr></thead>
+    <tbody>
+      <tr><td>RECOGIDA</td><td>49.54</td><td>-139.35</td><td>64.81</td><td>159.8</td><td>208.9, 0.0, 27.5</td></tr>
+      <tr><td>TRANSPORTE</td><td>115.77</td><td>-132.74</td><td>16.97</td><td>184.4</td><td>185.0, 0.0, 250.0</td></tr>
+      <tr><td>HUECO_INFERIOR</td><td>120.15</td><td>-88.38</td><td>-31.78</td><td>329.9</td><td>145.0, 0.0, 430.0</td></tr>
+      <tr><td>HUECO_SUPERIOR</td><td>97.50</td><td>-36.09</td><td>-61.42</td><td>437.4</td><td>145.0, 0.0, 540.0</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid">
+
+      <figure>
+        <a href="pose_recogida.png">
+          <img src="pose_recogida.png" alt="Pose RECOGIDA">
+        </a>
+        <figcaption><strong>RECOGIDA</strong><br>
+          q1=49.54°, q2=-139.35°, q3=64.81°<br>
+          distancia hombro-muñeca 159.8 mm
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="pose_transporte.png">
+          <img src="pose_transporte.png" alt="Pose TRANSPORTE">
+        </a>
+        <figcaption><strong>TRANSPORTE</strong><br>
+          q1=115.77°, q2=-132.74°, q3=16.97°<br>
+          distancia hombro-muñeca 184.4 mm
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="pose_hueco_inferior.png">
+          <img src="pose_hueco_inferior.png" alt="Pose HUECO_INFERIOR">
+        </a>
+        <figcaption><strong>HUECO_INFERIOR</strong><br>
+          q1=120.15°, q2=-88.38°, q3=-31.78°<br>
+          distancia hombro-muñeca 329.9 mm
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="pose_hueco_superior.png">
+          <img src="pose_hueco_superior.png" alt="Pose HUECO_SUPERIOR">
+        </a>
+        <figcaption><strong>HUECO_SUPERIOR</strong><br>
+          q1=97.50°, q2=-36.09°, q3=-61.42°<br>
+          distancia hombro-muñeca 437.4 mm
+        </figcaption>
+      </figure>
+  </div>
+
+  <h2>Comparativa</h2>
+  <div class="grande">
+    <img src="comparativa_poses.png" alt="Comparativa de poses">
+  </div>
+
+  <h2>Montaje y guardado</h2>
+  <div class="grid">
+    <figure>
+      <a href="chasis_guardado.png"><img src="chasis_guardado.png" alt="Chasis guardado"></a>
+      <figcaption><strong>Chasis guardado</strong><br>
+        Configuración aprobada: chasis sin brazo. El cubo de
+        250 mm se aplica a esta configuración.</figcaption>
+    </figure>
+    <figure>
+      <a href="brazo_modulo.png"><img src="brazo_modulo.png" alt="Módulo de brazo"></a>
+      <figcaption><strong>Brazo como módulo separado</strong><br>
+        Se acopla en el hombro mediante el acople rápido; no forma parte de la
+        configuración de guardado del chasis.</figcaption>
+    </figure>
+  </div>
+
+  <h2>Archivos de impresión 3D (.STL)</h2>
+  <table>
+    <thead><tr><th>Archivo</th><th>Pieza</th><th>Bytes</th></tr></thead>
+    <tbody>
+      <tr><td><a href="../piezas_3d/acople_hombro.stl">acople_hombro.stl</a></td><td>Brida y eje del acople rápido</td><td>43984</td></tr>
+      <tr><td><a href="../piezas_3d/eslabon_codo_muneca.stl">eslabon_codo_muneca.stl</a></td><td>Eslabón codo-muñeca</td><td>70384</td></tr>
+      <tr><td><a href="../piezas_3d/eslabon_hombro_codo.stl">eslabon_hombro_codo.stl</a></td><td>Eslabón hombro-codo</td><td>70384</td></tr>
+      <tr><td><a href="../piezas_3d/horquilla_rueda_loca.stl">horquilla_rueda_loca.stl</a></td><td>Horquilla de rueda loca</td><td>4684</td></tr>
+      <tr><td><a href="../piezas_3d/mordazas_pinza.stl">mordazas_pinza.stl</a></td><td>Mordazas de la pinza</td><td>15684</td></tr>
+      <tr><td><a href="../piezas_3d/palma_pinza.stl">palma_pinza.stl</a></td><td>Palma de la pinza</td><td>684</td></tr>
+      <tr><td><a href="../piezas_3d/placa_camara.stl">placa_camara.stl</a></td><td>Placa móvil de cámara</td><td>684</td></tr>
+      <tr><td><a href="../piezas_3d/soporte_camara.stl">soporte_camara.stl</a></td><td>Soporte fijo de cámara</td><td>82084</td></tr>
+      <tr><td><a href="../piezas_3d/soporte_motor_derecho.stl">soporte_motor_derecho.stl</a></td><td>Soporte de motor derecho</td><td>20384</td></tr>
+      <tr><td><a href="../piezas_3d/soporte_motor_izquierdo.stl">soporte_motor_izquierdo.stl</a></td><td>Soporte de motor izquierdo</td><td>14084</td></tr>
+      <tr><td><a href="../piezas_3d/torre_hombro.stl">torre_hombro.stl</a></td><td>Torreta del hombro</td><td>37684</td></tr>
+      <tr><td><a href="../piezas_3d/yugo_hombro.stl">yugo_hombro.stl</a></td><td>Horquilla y collar del hombro</td><td>74184</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Archivos de corte en trupan 3,0 mm (.DXF)</h2>
+  <table>
+    <thead><tr><th>Archivo</th><th>Placa</th><th>Bytes</th></tr></thead>
+    <tbody>
+      <tr><td><a href="../carton_3mm/bandeja_placa.dxf">bandeja_placa.dxf</a></td><td>Bandeja de electrónica (solo placa)</td><td>47204</td></tr>
+      <tr><td><a href="../carton_3mm/carton_trupan_3mm_conjunto.dxf">carton_trupan_3mm_conjunto.dxf</a></td><td>Lámina conjunta de corte</td><td>59416</td></tr>
+      <tr><td><a href="../carton_3mm/pared_delantera.dxf">pared_delantera.dxf</a></td><td>Pared delantera</td><td>43995</td></tr>
+      <tr><td><a href="../carton_3mm/pared_lateral_derecha.dxf">pared_lateral_derecha.dxf</a></td><td>Pared lateral derecha</td><td>44262</td></tr>
+      <tr><td><a href="../carton_3mm/pared_lateral_izquierda.dxf">pared_lateral_izquierda.dxf</a></td><td>Pared lateral izquierda</td><td>44266</td></tr>
+      <tr><td><a href="../carton_3mm/pared_trasera.dxf">pared_trasera.dxf</a></td><td>Pared trasera</td><td>43991</td></tr>
+      <tr><td><a href="../carton_3mm/placa_base.dxf">placa_base.dxf</a></td><td>Placa base</td><td>44894</td></tr>
+      <tr><td><a href="../carton_3mm/placa_superior.dxf">placa_superior.dxf</a></td><td>Placa superior</td><td>47298</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Planos y conjuntos de referencia</h2>
+  <ul>
+    <li><a href="../planos/robot_planos_1a1.pdf">PDF técnico de 10 láminas (escala 1:1)</a></li>
+    <li><a href="../conjunto/robot_completo.step">Conjunto completo en STEP</a></li>
+    <li><a href="../conjunto/robot_completo.stl">Conjunto completo en STL</a></li>
+    <li><a href="../conjunto/chasis_carton.step">Chasis de cartón en STEP</a></li>
+    <li><a href="../conjunto/brazo_modulo.step">Brazo desmontado en STEP</a></li>
+  </ul>
+
+  <h2>Pendientes de verificación física</h2>
+  <ol>
+      <li>FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión.</li>
+      <li>Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real.</li>
+      <li>Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real.</li>
+      <li>Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen.</li>
+      <li>Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware.</li>
+      <li>Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros.</li>
+      <li>Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes.</li>
+      <li>Verificar en banco que el brazo y la pinza no interfieren con el soporte de cámara al girar la torreta ±90° en todas las poses.</li>
+      <li>Comprobar el apriete del acople rápido y el juego radial de 0,2 mm con las piezas impresas.</li>
+      <li>Confirmar que los dos tornillos M3 del soporte de cámara no tocan la electrónica de la bandeja.</li>
+  </ol>
+
+  <footer>
+    Documentación de montaje: <a href="../../../docs/montaje.md">docs/montaje.md</a> ·
+    Conexiones: <a href="../../../docs/conexiones.md">docs/conexiones.md</a> ·
+    Planos y simulación: <a href="../../../docs/planos_y_simulacion.md">docs/planos_y_simulacion.md</a><br>
+    Evidencia: <code>tests/resultados/simulacion_cad.md</code> y
+    <code>tests/resultados/simulacion_cad.json</code>.
+  </footer>
+</body>
+</html>

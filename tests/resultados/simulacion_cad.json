@@ -1,0 +1,302 @@
+{
+  "fecha": "2026-12-12T11:17:41",
+  "resumen": {
+    "poses": 4,
+    "imagenes": 7,
+    "gif": true,
+    "comprobaciones": 16,
+    "fallos_criticos": 0,
+    "pendientes": 10,
+    "listo": true
+  },
+  "poses": [
+    {
+      "nombre": "RECOGIDA",
+      "q1": 49.54,
+      "q2": -139.35,
+      "q3": 64.81,
+      "tool": -25.0,
+      "distancia_mm": 159.77,
+      "muneca_mm": [
+        150.0,
+        0.0,
+        55.0
+      ],
+      "pelota_mm": [
+        208.9,
+        0.0,
+        27.5
+      ],
+      "x_hombro_mm": 150.0,
+      "altura_muneca_mm": 55.0,
+      "angulo_pinza_deg": -25.0,
+      "archivo": "cad/export/simulacion/pose_recogida.png",
+      "bytes": 48170,
+      "con_arco": false
+    },
+    {
+      "nombre": "TRANSPORTE",
+      "q1": 115.77,
+      "q2": -132.74,
+      "q3": 16.97,
+      "tool": 0.0,
+      "distancia_mm": 184.39,
+      "muneca_mm": [
+        120.0,
+        0.0,
+        250.0
+      ],
+      "pelota_mm": [
+        185.0,
+        0.0,
+        250.0
+      ],
+      "x_hombro_mm": 120.0,
+      "altura_muneca_mm": 250.0,
+      "angulo_pinza_deg": 0.0,
+      "archivo": "cad/export/simulacion/pose_transporte.png",
+      "bytes": 51185,
+      "con_arco": false
+    },
+    {
+      "nombre": "HUECO_INFERIOR",
+      "q1": 120.15,
+      "q2": -88.38,
+      "q3": -31.78,
+      "tool": -0.0,
+      "distancia_mm": 329.85,
+      "muneca_mm": [
+        80.0,
+        0.0,
+        430.0
+      ],
+      "pelota_mm": [
+        145.0,
+        0.0,
+        430.0
+      ],
+      "x_hombro_mm": 80.0,
+      "altura_muneca_mm": 430.0,
+      "angulo_pinza_deg": 0.0,
+      "archivo": "cad/export/simulacion/pose_hueco_inferior.png",
+      "bytes": 71333,
+      "con_arco": true
+    },
+    {
+      "nombre": "HUECO_SUPERIOR",
+      "q1": 97.5,
+      "q2": -36.09,
+      "q3": -61.42,
+      "tool": 0.0,
+      "distancia_mm": 437.38,
+      "muneca_mm": [
+        80.0,
+        0.0,
+        540.0
+      ],
+      "pelota_mm": [
+        145.0,
+        0.0,
+        540.0
+      ],
+      "x_hombro_mm": 80.0,
+      "altura_muneca_mm": 540.0,
+      "angulo_pinza_deg": 0.0,
+      "archivo": "cad/export/simulacion/pose_hueco_superior.png",
+      "bytes": 71273,
+      "con_arco": true
+    }
+  ],
+  "modulos": [
+    {
+      "nombre": "chasis_guardado",
+      "archivo": "cad/export/simulacion/chasis_guardado.png",
+      "bytes": 66729
+    },
+    {
+      "nombre": "brazo_modulo",
+      "archivo": "cad/export/simulacion/brazo_modulo.png",
+      "bytes": 47703
+    }
+  ],
+  "secuencia": {
+    "nombre": "secuencia_movimiento",
+    "archivo": "cad/export/simulacion/secuencia_movimiento.gif",
+    "bytes": 372275,
+    "fotogramas": 31,
+    "fps": 8,
+    "poses": [
+      "RECOGIDA",
+      "TRANSPORTE",
+      "HUECO_INFERIOR",
+      "HUECO_SUPERIOR"
+    ]
+  },
+  "comparativa": {
+    "nombre": "comparativa_poses",
+    "archivo": "cad/export/simulacion/comparativa_poses.png",
+    "bytes": 188142,
+    "tamano_px": [
+      2436,
+      1894
+    ]
+  },
+  "archivos": [
+    {
+      "archivo": "cad/export/simulacion/brazo_modulo.png",
+      "bytes": 47703,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/chasis_guardado.png",
+      "bytes": 66729,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/comparativa_poses.png",
+      "bytes": 188142,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/index.html",
+      "bytes": 10890,
+      "tipo": "html"
+    },
+    {
+      "archivo": "cad/export/simulacion/pose_hueco_inferior.png",
+      "bytes": 71333,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/pose_hueco_superior.png",
+      "bytes": 71273,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/pose_recogida.png",
+      "bytes": 48170,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/pose_transporte.png",
+      "bytes": 51185,
+      "tipo": "png"
+    },
+    {
+      "archivo": "cad/export/simulacion/secuencia_movimiento.gif",
+      "bytes": 372275,
+      "tipo": "gif"
+    }
+  ],
+  "comprobaciones": [
+    {
+      "nombre": "Imagen pose_recogida.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 48170 bytes"
+    },
+    {
+      "nombre": "Imagen pose_transporte.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 51185 bytes"
+    },
+    {
+      "nombre": "Imagen pose_hueco_inferior.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 71333 bytes"
+    },
+    {
+      "nombre": "Imagen pose_hueco_superior.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 71273 bytes"
+    },
+    {
+      "nombre": "Imagen chasis_guardado.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 66729 bytes"
+    },
+    {
+      "nombre": "Imagen brazo_modulo.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "1200x900 px, 47703 bytes"
+    },
+    {
+      "nombre": "Imagen comparativa_poses.png",
+      "correcto": true,
+      "critico": true,
+      "detalle": "2436x1894 px, 188142 bytes"
+    },
+    {
+      "nombre": "Secuencia GIF",
+      "correcto": true,
+      "critico": true,
+      "detalle": "31 cuadros, 372275 bytes"
+    },
+    {
+      "nombre": "Galería HTML con enlaces de fabricación",
+      "correcto": true,
+      "critico": true,
+      "detalle": "incluye enlaces a STL, DXF y PDF"
+    },
+    {
+      "nombre": "STL de impresión disponibles",
+      "correcto": true,
+      "critico": true,
+      "detalle": "12 de 12 archivos en cad/export/piezas_3d/"
+    },
+    {
+      "nombre": "DXF de trupan disponibles",
+      "correcto": true,
+      "critico": true,
+      "detalle": "8 archivos en cad/export/carton_3mm/ (7 placas + lámina conjunta)"
+    },
+    {
+      "nombre": "PDF técnico disponible",
+      "correcto": true,
+      "critico": true,
+      "detalle": "81764 bytes"
+    },
+    {
+      "nombre": "Alcance RECOGIDA",
+      "correcto": true,
+      "critico": true,
+      "detalle": "159.8 mm de 460 mm"
+    },
+    {
+      "nombre": "Alcance TRANSPORTE",
+      "correcto": true,
+      "critico": true,
+      "detalle": "184.4 mm de 460 mm"
+    },
+    {
+      "nombre": "Alcance HUECO_INFERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "329.9 mm de 460 mm"
+    },
+    {
+      "nombre": "Alcance HUECO_SUPERIOR",
+      "correcto": true,
+      "critico": true,
+      "detalle": "437.4 mm de 460 mm"
+    }
+  ],
+  "pendientes": [
+    "FOV real, orientación y posición de la lente del módulo OV3660: no constan en cad/params.py; medir en prueba física antes de fijar la pose de visión.",
+    "Envolvente real del SG90: se usa provisionalmente la del MG90S (PINZA.servo_largo/ancho/alto); sustituir por la medida real.",
+    "Sujeción del módulo OV3660 (taladros, conector FFC y separación al soporte): pendiente de la pieza real.",
+    "Enlace servo-cámara y topes de inclinación: definir y calibrar en banco; el CAD solo reserva el volumen.",
+    "Verificar que la cámara no invade el barrido del brazo con q1 < 20° o giros de torreta fuera de las poses de misión; limitar en firmware.",
+    "Taladrar la bandeja usando la base como plantilla para los dos tornillos M3; la bandeja del CAD no incluye esos agujeros.",
+    "Definir el montaje del pasador de giro en la placa (fijo o con alojamiento) y su retención axial; el CAD los muestra coincidentes.",
+    "Verificar en banco que el brazo y la pinza no interfieren con el soporte de cámara al girar la torreta ±90° en todas las poses.",
+    "Comprobar el apriete del acople rápido y el juego radial de 0,2 mm con las piezas impresas.",
+    "Confirmar que los dos tornillos M3 del soporte de cámara no tocan la electrónica de la bandeja."
+  ],
+  "nota": "La simulación usa exclusivamente la geometría de cad/params.py y de los módulos CAD validados. No añade cotas ni componentes. La animación interpola q1/q2/q3 y no valida colisiones ni dinámica."
+}
